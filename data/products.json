@@ -1,39 +1,39 @@
 {
-  "_ghi_chu": "Nguồn: ảnh thực tế và biển hiệu của Đồ Gỗ Hùng Hồng. Không ghi giá bán. Mục image = null nghĩa là CHƯA có ảnh, cần bổ sung vào assets/images/.",
+  "_ghi_chu": "Nguồn: ảnh thực tế và biển hiệu của Đồ Gỗ Hùng Hồng (Làng nghề Chuyên Mỹ - Phú Xuyên - Hà Nội). Không tự bịa giá bán. Mục image = null nghĩa là CHƯA có ảnh, cần bổ sung vào assets/images/.",
   "hero": {
     "src": "./assets/images/dai-dien-hung-hong.jpg",
-    "alt": "Bộ sưu tập tranh, đĩa và sập khảm trai, khảm ốc tại khu trưng bày làng nghề Chuyên Mỹ"
+    "alt": "Bộ sưu tập tranh, đĩa và trường kỷ chạm khảm ốc, khảm trai tại khu trưng bày Đồ Gỗ Hùng Hồng - làng nghề Chuyên Mỹ"
   },
   "gallery": [
     {
       "id": "bien-hieu",
       "src": "./assets/images/bien-hieu-hung-hong.jpg",
       "name": "Biển hiệu cơ sở Thôn Thượng",
-      "caption": "Biển hiệu: Đũa gỗ - Đồ gỗ chạm, khảm ốc, trai - Các mặt hàng quà tặng (sản xuất, bán buôn, bán lẻ)."
+      "caption": "Biển hiệu Đồ Gỗ Hùng Hồng: Sản xuất - Bán buôn, bán lẻ Đũa gỗ - Đồ gỗ chạm, khảm ốc, trai - Các mặt hàng quà tặng."
     },
     {
       "id": "cong-chao",
       "src": "./assets/images/cong-chao-festival.jpg",
-      "name": "Cổng chào Điểm du lịch làng nghề",
+      "name": "Cổng chào Điểm du lịch làng nghề Chuyên Mỹ",
       "caption": "Cổng chào Điểm du lịch làng nghề - Trung tâm trưng bày sản phẩm làng nghề truyền thống, sản phẩm OCOP xã Chuyên Mỹ."
     },
     {
       "id": "bang-diem-du-lich",
       "src": "./assets/images/diem-du-lich-lang-nghe.jpg",
       "name": "Bảng Điểm du lịch làng nghề (Thôn Trung)",
-      "caption": "UBND xã Chuyên Mỹ - HTX Nông nghiệp Phú Chuyên: Điểm du lịch làng nghề, Trung tâm thiết kế sáng tạo."
+      "caption": "UBND xã Chuyên Mỹ - HTX Nông nghiệp Phú Chuyên: Điểm du lịch làng nghề, Trung tâm thiết kế sáng tạo, giới thiệu, quảng bá và bán sản phẩm làng nghề truyền thống, sản phẩm OCOP xã Chuyên Mỹ."
     },
     {
       "id": "den-long",
       "src": "./assets/images/khong-gian-den-long.jpg",
       "name": "Không gian đèn lồng khu trưng bày",
-      "caption": "Lối vào khu trưng bày với cột đèn lồng và hồ nước nhỏ."
+      "caption": "Lối vào khu trưng bày làng nghề Chuyên Mỹ với hàng đèn lồng và hồ nước."
     },
     {
       "id": "toan-canh",
       "src": "./assets/images/toan-canh-khu-trung-bay.jpg",
-      "name": "Toàn cảnh khu trưng bày",
-      "caption": "Toàn cảnh khu trưng bày sản phẩm làng nghề Chuyên Mỹ."
+      "name": "Toàn cảnh khu trưng bày làng nghề",
+      "caption": "Toàn cảnh khuôn viên khu trưng bày sản phẩm làng nghề Chuyên Mỹ (Thôn Trung - Phú Xuyên - Hà Nội)."
     }
   ],
   "categories": [
@@ -60,81 +60,72 @@
       "name": "Tranh khảm trai Vinh quy bái tổ",
       "category": "tranh-binh-phong",
       "image": "./assets/images/tranh-kham-trai-vinh-quy-bai-to.jpg",
-      "desc": "Tranh khảm trai khổ ngang tả đoàn rước, cầu cổng làng, cây đa cổ thụ và kiến trúc làng quê Việt.",
-      "material": "Khảm trai trên nền gỗ (chi tiết liên hệ xưởng)",
-      "source": "Tên tác phẩm theo xác nhận của chủ cơ sở. Ảnh thật từ kho ảnh của chủ cơ sở."
-    },
-    {
-      "id": "ong-but-kham-sen",
-      "name": "Ống cắm bút khảm sen",
-      "category": "dia-vat-pham",
-      "image": "./assets/images/ong-but-kham-sen.jpg",
-      "desc": "Ống gỗ khảm ốc, trai họa tiết hoa sen.",
-      "material": "Gỗ khảm ốc/trai (chi tiết liên hệ xưởng)",
-      "source": "Tên gọi mô tả theo ảnh, cần chủ cơ sở xác nhận. Ảnh thật từ kho ảnh của chủ cơ sở."
-    },
-    {
-      "id": "dia-tron-kham-chim-hoa",
-      "name": "Đĩa tròn khảm chim hoa",
-      "category": "dia-vat-pham",
-      "image": "./assets/images/dia-tron-kham-chim-hoa.jpg",
-      "desc": "Đĩa tròn khảm ốc, trai hình chim đậu cành hoa, đặt trên đế gỗ chạm.",
-      "material": "Gỗ khảm ốc/trai (chi tiết liên hệ xưởng)",
-      "source": "Tên gọi mô tả theo ảnh, cần chủ cơ sở xác nhận. Ảnh thật từ kho ảnh của chủ cơ sở."
-    },
-    {
-      "id": "binh-phong-kham-hoa-chim",
-      "name": "Bình phong khảm hoa chim",
-      "category": "tranh-binh-phong",
-      "image": "./assets/images/binh-phong-kham-hoa-chim.jpg",
-      "desc": "Bình phong gỗ khảm ốc, trai họa tiết cành hoa, bướm và chim.",
-      "material": "Gỗ khảm ốc/trai (chi tiết liên hệ xưởng)",
-      "source": "Tên gọi mô tả theo ảnh, cần chủ cơ sở xác nhận. Ảnh thật từ kho ảnh của chủ cơ sở."
-    },
-    {
-      "id": "tranh-kham-chu-phuc",
-      "name": "Tranh khảm chữ Phúc",
-      "category": "tranh-binh-phong",
-      "image": "./assets/images/tranh-kham-chu-phuc.jpg",
-      "desc": "Tranh khung gỗ khảm chữ Phúc lớn ở giữa, xung quanh là các chữ Phúc nhỏ.",
-      "material": "Gỗ khảm ốc/trai (chi tiết liên hệ xưởng)",
-      "source": "Tên gọi mô tả theo ảnh, cần chủ cơ sở xác nhận. Ảnh thật từ kho ảnh của chủ cơ sở."
+      "desc": "Tranh khảm trai khổ ngang tái hiện đoàn rước võng lọng, cầu cổng làng, cây đa cổ thụ và kiến trúc làng quê Việt.",
+      "material": "Khảm trai trên nền gỗ (chi tiết kích thước liên hệ xưởng)",
+      "source": "Tên tác phẩm theo xác nhận thực tế. Ảnh chụp tại cơ sở."
     },
     {
       "id": "dia-kham-rong",
       "name": "Đĩa khảm Rồng",
       "category": "dia-vat-pham",
       "image": "./assets/images/dia-kham-rong.jpg",
-      "desc": "Đĩa trưng bày khảm họa tiết Rồng trên đế gỗ chạm. Chỉ giữ 1 ảnh đẹp nhất.",
-      "material": "Chi tiết chất liệu, kích thước: liên hệ xưởng",
-      "source": "Tên tác phẩm theo xác nhận của chủ cơ sở. Ảnh thật từ kho ảnh của chủ cơ sở."
+      "desc": "Đĩa gỗ vành lượn cánh sen khảm họa tiết Rồng uy nghi vờn mây, đặt trên đế gỗ chạm thủ công (có tem Đồ Gỗ Hùng Hồng).",
+      "material": "Gỗ tự nhiên khảm ốc, trai kèm đế gỗ chạm (chi tiết liên hệ xưởng)",
+      "source": "Tên tác phẩm theo xác nhận thực tế. Ảnh chụp tại cơ sở Đồ Gỗ Hùng Hồng."
     },
     {
       "id": "dia-bau-duc-kham-oc-do-tich-co-trang-trung-quoc",
       "name": "Đĩa bầu dục khảm ốc đỏ tích cổ trang Trung Quốc",
       "category": "dia-vat-pham",
       "image": "./assets/images/dia-bau-duc-kham-oc-do-tich-co-trang-trung-quoc.jpg",
-      "desc": "Đĩa hình bầu dục khảm ốc đỏ, thể hiện tích cổ trang Trung Quốc, đặt trên đế gỗ chạm. Ảnh nền sáng có bóng đổ tự nhiên.",
-      "material": "Khảm ốc đỏ (chi tiết liên hệ xưởng)",
-      "source": "Tên tác phẩm theo xác nhận của chủ cơ sở. Ảnh thật từ kho ảnh của chủ cơ sở."
+      "desc": "Đĩa gỗ dáng bầu dục viền đốt trúc khảm ốc đỏ tích cổ trang Trung Quốc, đặt trên đế gỗ chạm.",
+      "material": "Gỗ tự nhiên khảm ốc đỏ kèm đế gỗ chạm (chi tiết liên hệ xưởng)",
+      "source": "Tên tác phẩm theo xác nhận thực tế. Ảnh thực tế từ kho ảnh cơ sở."
     },
     {
-      "id": "vat-pham-co-nap-nen-do",
-      "name": "Vật phẩm nhỏ có nắp (ảnh mẫu từ kho ảnh)",
+      "id": "tranh-kham-chu-phuc",
+      "name": "Tranh khảm chữ Phúc (Bách Phúc)",
+      "category": "tranh-binh-phong",
+      "image": "./assets/images/tranh-kham-chu-phuc.jpg",
+      "desc": "Tranh vuông khung gỗ khảm chữ Phúc lớn ở tâm cùng các chữ Phúc nhỏ bao quanh (Phúc như Đông Hải).",
+      "material": "Khung và ván gỗ khảm ốc, trai (chi tiết liên hệ xưởng)",
+      "source": "Ảnh thực tế từ kho ảnh cơ sở. Tên gọi mô tả theo họa tiết trên tranh."
+    },
+    {
+      "id": "binh-phong-kham-hoa-chim",
+      "name": "Bình phong khảm hoa hồng & chim hoa",
+      "category": "tranh-binh-phong",
+      "image": "./assets/images/binh-phong-kham-hoa-chim.jpg",
+      "desc": "Bình phong gỗ chạm khảm ốc, trai họa tiết khóm hoa hồng, đôi bướm và chim chóc sinh động.",
+      "material": "Gỗ tự nhiên chạm khảm ốc, trai (chi tiết liên hệ xưởng)",
+      "source": "Ảnh thực tế chụp tại cơ sở Đồ Gỗ Hùng Hồng. Tên gọi mô tả theo họa tiết."
+    },
+    {
+      "id": "dia-tron-kham-chim-hoa",
+      "name": "Đĩa tròn khảm chim hoa",
       "category": "dia-vat-pham",
-      "image": "./assets/images/vat-pham-co-nap-nen-do.jpg",
-      "desc": "Nhiều vật phẩm nhỏ tròn có nắp, màu đồng nâu, lòng bạc, chụp trên nền vải đỏ.",
-      "material": "Chưa xác định, liên hệ xưởng để biết chất liệu",
-      "source": "Ảnh thật trong kho ảnh (IMG_4309). Tên gọi chính thức cần chủ cơ sở xác nhận."
+      "image": "./assets/images/dia-tron-kham-chim-hoa.jpg",
+      "desc": "Đĩa gỗ tròn viền triện khảm ốc, trai cảnh chim đậu cành hoa, đặt trên đế gỗ chạm.",
+      "material": "Gỗ tự nhiên khảm ốc, trai kèm đế gỗ (chi tiết liên hệ xưởng)",
+      "source": "Ảnh thực tế từ kho ảnh cơ sở. Tên gọi mô tả theo họa tiết."
+    },
+    {
+      "id": "ong-but-kham-sen",
+      "name": "Ống cắm bút gỗ khảm sen",
+      "category": "dia-vat-pham",
+      "image": "./assets/images/ong-but-kham-sen.jpg",
+      "desc": "Ống gỗ tiện vân tự nhiên khảm ốc, trai họa tiết hoa sen và chuồn chuồn.",
+      "material": "Gỗ tự nhiên khảm ốc, trai (chi tiết liên hệ xưởng)",
+      "source": "Ảnh thực tế từ kho ảnh cơ sở. Tên gọi mô tả theo họa tiết."
     },
     {
       "id": "dua-go-qua-tang",
       "name": "Đũa gỗ & quà tặng thủ công",
       "category": "dua-qua-tang",
       "image": null,
-      "desc": "Đũa gỗ và các mặt hàng quà tặng, sản xuất, bán buôn, bán lẻ; nhận đặt hàng theo yêu cầu.",
-      "material": "Gỗ (theo yêu cầu đặt hàng)",
-      "source": "Theo biển hiệu cơ sở. Cần bổ sung ảnh sản phẩm."
+      "desc": "Sản xuất, bán buôn, bán lẻ đũa gỗ và các mặt hàng quà tặng thủ công; nhận đặt hàng theo yêu cầu.",
+      "material": "Gỗ tự nhiên (theo yêu cầu đặt hàng)",
+      "source": "Theo biển hiệu Đồ Gỗ Hùng Hồng. Đang chờ bổ sung ảnh thực tế."
     }
   ],
   "priceText": "Liên hệ báo giá trực tiếp tại xưởng"

@@ -94,27 +94,35 @@
     c.name = i.name.trim() || DEFAULT_NAME;
     return c;
   }
-  function renderBrand() {
-    var c = contacts();
-    $$('[data-bind="name"]').forEach(function (n) { n.textContent = c.name; });
-    $$('[data-bind="name-upper"]').forEach(function (n) { n.textContent = c.name.toUpperCase(); });
-    $$('[data-bind="phone1"]').forEach(function (n) { n.textContent = c.phones[0].display; });
-    $$('[data-bind="phone2"]').forEach(function (n) { if (c.phones[1]) n.textContent = c.phones[1].display; });
-    $$('[data-bind="email"]').forEach(function (n) { n.textContent = c.email; });
-    $$('[data-phone2-wrap]').forEach(function (n) { n.hidden = !c.phones[1]; n.style.display = c.phones[1] ? '' : 'none'; });
-    var setHref = function (key, href) { $$('[data-link="' + key + '"]').forEach(function (a) { a.setAttribute('href', href); }); };
+  function applyBrandToRoot(root, c, addressText, d, okDomain) {
+    $$('[data-bind="name"]', root).forEach(function (n) { n.textContent = c.name; });
+    $$('[data-bind="name-upper"]', root).forEach(function (n) { n.textContent = c.name.toUpperCase(); });
+    $$('[data-bind="phone1"]', root).forEach(function (n) { n.textContent = c.phones[0].display; });
+    $$('[data-bind="phone2"]', root).forEach(function (n) { if (c.phones[1]) n.textContent = c.phones[1].display; });
+    $$('[data-bind="email"]', root).forEach(function (n) { n.textContent = c.email; });
+    $$('[data-phone2-wrap]', root).forEach(function (n) { n.hidden = !c.phones[1]; n.style.display = c.phones[1] ? '' : 'none'; });
+    var setHref = function (key, href) { $$('[data-link="' + key + '"]', root).forEach(function (a) { a.setAttribute('href', href); }); };
     setHref('tel1', 'tel:' + c.phones[0].raw);
     setHref('zalo1', 'https://zalo.me/' + c.phones[0].raw);
     if (c.phones[1]) { setHref('tel2', 'tel:' + c.phones[1].raw); setHref('zalo2', 'https://zalo.me/' + c.phones[1].raw); }
     setHref('mail', 'mailto:' + c.email);
-    var addr = $('[data-bind="address1"]');
-    if (addr) addr.textContent = state.info.address.trim() || 'Đường Nhà Văn Hóa Thôn Thượng – Chuyên Mỹ – Phú Xuyên – Hà Nội.';
+    $$('[data-bind="address1"]', root).forEach(function (n) { n.textContent = addressText; });
+    var meta = $('meta[name="custom-domain"]', root);
+    if (meta) meta.setAttribute('content', okDomain ? d : '');
+    var line = $('#domainLine', root);
+    if (line) {
+      if (okDomain) { line.hidden = false; line.textContent = 'Tên miền website: ' + d; } else { line.hidden = true; line.textContent = ''; }
+    }
+  }
+  function renderBrand() {
+    var c = contacts();
+    var addr = state.info.address.trim() || 'Đường Nhà Văn Hóa Thôn Thượng – Chuyên Mỹ – Phú Xuyên – Hà Nội.';
+    var d = normDomain(state.info.domain), ok = validDomain(d);
+    applyBrandToRoot(document, c, addr, d, ok);
     document.title = c.name + ' - Chạm gỗ, khảm ốc, khảm trai làng nghề Chuyên Mỹ';
-    var d = normDomain(state.info.domain);
-    var meta = $('meta[name="custom-domain"]');
-    if (meta) meta.setAttribute('content', validDomain(d) ? d : '');
-    var line = $('#domainLine');
-    if (validDomain(d)) { line.hidden = false; line.textContent = 'Tên miền website: ' + d; } else { line.hidden = true; }
+    if (DATA.hero && DATA.hero.src && $('#heroImg')) {
+      $('#heroImg').setAttribute('alt', DATA.hero.alt || c.name);
+    }
   }
 
   /* ---------- Sản phẩm ---------- */
@@ -311,19 +319,25 @@
     var savedAt = Date.now();
     var snap = JSON.parse(JSON.stringify(state)); snap.savedAt = savedAt;
     doc.getElementById('site-state').textContent = JSON.stringify(snap).replace(/</g, '\\u003c');
+    doc.getElementById('site-data').textContent = JSON.stringify(DATA).replace(/<\//g, '<\\/');
     var c = contacts(), d = normDomain(state.info.domain), okDomain = validDomain(d);
+    var addr = state.info.address.trim() || 'Đường Nhà Văn Hóa Thôn Thượng – Chuyên Mỹ – Phú Xuyên – Hà Nội.';
+    applyBrandToRoot(doc, c, addr, d, okDomain);
     doc.title = c.name + ' - Chạm gỗ, khảm ốc, khảm trai làng nghề Chuyên Mỹ';
-    var meta = doc.querySelector('meta[name="custom-domain"]'); if (meta) meta.setAttribute('content', okDomain ? d : '');
+    $$('link[rel="canonical"]', doc.head).forEach(function (l) { l.parentNode.removeChild(l); });
     if (okDomain) {
       var link = doc.createElement('link'); link.setAttribute('rel', 'canonical'); link.setAttribute('href', 'https://' + d + '/');
       doc.head.appendChild(link);
     }
+    Array.prototype.slice.call(doc.head.childNodes).forEach(function (n) {
+      if (n.nodeType === 8) doc.head.removeChild(n);
+    });
     var clean = function (s) { return String(s).replace(/-{2,}|[<>]/g, ' '); };
-    var note = '\n<!-- XUẤT TỪ BẢNG ĐIỀN NHANH ' + clean(new Date(savedAt).toLocaleString('vi-VN')) +
+    var noteText = ' XUẤT TỪ BẢNG ĐIỀN NHANH ' + clean(new Date(savedAt).toLocaleString('vi-VN')) +
       '\n  Thương hiệu: ' + clean(c.name) + '\n  SĐT/Zalo: ' + clean(c.phones.map(function (p) { return p.display; }).join(' / ')) +
-      '\n  Email: ' + clean(c.email) + '\n  Tên miền: ' + (okDomain ? d : '(chưa có)') + ' -->\n';
-    var out = doc.documentElement.outerHTML;
-    return '<!DOCTYPE html>\n' + out.replace('<head>', function () { return '<head>' + note; });
+      '\n  Email: ' + clean(c.email) + '\n  Tên miền: ' + (okDomain ? d : '(chưa có)') + ' ';
+    doc.head.insertBefore(doc.createComment(noteText), doc.head.firstChild);
+    return '<!DOCTYPE html>\n' + doc.documentElement.outerHTML;
   }
   function bytes(n) { return n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB'; }
   function stateBytes() { return stateJson().length; }
@@ -404,8 +418,30 @@
 
   /* ---------- Sự kiện ---------- */
   function init() {
+    /* Nếu mở file index.html tải về ở thư mục Downloads (thiếu ./assets/images/), tự nạp ảnh từ GitHub Pages để xem trước không bị vỡ hình */
+    document.addEventListener('error', function (e) {
+      var el = e.target;
+      if (!el || el.tagName !== 'IMG' || el.getAttribute('data-fb')) return;
+      var raw = el.getAttribute('src') || '';
+      if (raw.indexOf('./assets/images/') === 0) {
+        el.setAttribute('data-fb', '1');
+        el.src = 'https://' + GH_USER + '.github.io/do-go-hung-hong/' + raw.slice(2);
+      }
+    }, true);
+
     $('#fImgCat').innerHTML = DATA.categories.filter(function (c) { return c.id !== 'all'; }).map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.label) + '</option>'; }).join('');
     fillInputs(); renderDomain(); renderAll(); toggleCat();
+
+    /* Khi chạy qua máy chủ web (http.server / Live Server / GitHub Pages), đồng bộ thêm từ data/products.json nếu có */
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      fetch('./data/products.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (j && Array.isArray(j.products)) {
+          DATA = j;
+          $('#fImgCat').innerHTML = DATA.categories.filter(function (c) { return c.id !== 'all'; }).map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.label) + '</option>'; }).join('');
+          renderAll();
+        }
+      }).catch(function () {});
+    }
 
     // menu
     var menu = $('#menu'), mb = $('#menuBtn');
