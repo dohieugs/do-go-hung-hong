@@ -370,6 +370,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--card);padding:12
     <h3><span class="num">4</span> Chỉ 1 cú bấm để xuất &amp; gửi cho anh</h3>
     <div class="stack">
       <button class="btn btn-gold big" type="button" id="dlBtn">Tải File index.html Hoàn Chỉnh</button>
+      <button class="btn btn-gold big" type="button" id="copyHtml">Copy File HTML (dán vào Zalo / Notepad)</button>
       <button class="btn btn-primary big" type="button" id="copyAll">Copy Toàn Bộ Nội Dung / Mã Đã Điền</button>
       <button class="btn btn-outline" type="button" id="resetBtn">Khôi Phục Mặc Định</button>
     </div>
@@ -877,6 +878,40 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--card);padding:12
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
     toast('Đã tải file index.html (' + bytes(html.length) + '). Hãy gửi file này cho anh.');
   }
+  /* Copy toàn bộ mã file index.html. Khi chạy trên web, ảnh có sẵn được nhúng luôn để file dán ra vẫn đủ ảnh. */
+  function toDataUrl(url) {
+    return fetch(url).then(function (r) { if (!r.ok) throw new Error('x'); return r.blob(); }).then(function (b) {
+      return new Promise(function (res, rej) { var f = new FileReader(); f.onload = function () { res(f.result); }; f.onerror = rej; f.readAsDataURL(b); });
+    }).then(function (u) {
+      return new Promise(function (res) {
+        var im = new Image();
+        im.onerror = function () { res(u); };
+        im.onload = function () {
+          var k = Math.min(1, 1000 / Math.max(im.naturalWidth, im.naturalHeight)), cv = document.createElement('canvas');
+          cv.width = Math.round(im.naturalWidth * k); cv.height = Math.round(im.naturalHeight * k);
+          cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height);
+          try { res(cv.toDataURL('image/jpeg', 0.78)); } catch (e) { res(u); }
+        };
+        im.src = u;
+      });
+    });
+  }
+  function copyHtmlFile() {
+    var html = buildHtml();
+    var paths = (html.match(/\.\/assets\/images\/[\w.\-]+/g) || []).filter(function (v, i, a) { return a.indexOf(v) === i; });
+    toast('Đang chuẩn bị mã file HTML…');
+    Promise.all(paths.map(function (p) {
+      return toDataUrl(p).then(function (u) { return [p, u]; }, function () { return null; });
+    })).then(function (pairs) {
+      var failed = 0;
+      pairs.forEach(function (x) { if (x) html = html.split(x[0]).join(x[1]); else failed++; });
+      return copyText(html).then(function (ok) {
+        if (!ok) toast('Không copy được (file quá nặng?). Hãy dùng nút Tải File index.html.');
+        else if (failed) toast('Đã copy mã HTML (' + bytes(html.length) + '). Ảnh có sẵn của trang chưa nhúng được; hãy dùng nút Tải File.');
+        else toast('Đã copy file HTML (' + bytes(html.length) + '). Dán vào Notepad rồi lưu thành index.html.');
+      });
+    });
+  }
   function summaryText() {
     var c = contacts(), d = normDomain(state.info.domain), ok = validDomain(d), L = [];
     L.push('=== THÔNG TIN KHÁCH ĐÃ ĐIỀN ===');
@@ -989,6 +1024,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--card);padding:12
       persist(); renderAll();
     });
     $('#dlBtn').addEventListener('click', download);
+    $('#copyHtml').addEventListener('click', copyHtmlFile);
     $('#copyAll').addEventListener('click', function () { copyText(summaryText()).then(function (ok) { toast(ok ? 'Đã copy. Hãy dán vào Zalo/tin nhắn gửi cho anh.' : 'Không copy được, hãy dùng nút Tải File.'); }); });
     $('#resetBtn').addEventListener('click', resetAll);
 
