@@ -1,756 +1,1012 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Đồ Gỗ Hùng Hồng | Đũa Gỗ – Đồ Gỗ Chạm, Khảm Ốc Trai & Quà Tặng Làng Nghề Chuyên Mỹ</title>
-  <meta
-    name="description"
-    content="Đồ Gỗ Hùng Hồng – Sản xuất, bán buôn, bán lẻ Đũa gỗ, Đồ gỗ chạm, khảm ốc, trai và các mặt hàng quà tặng thủ công tại làng nghề Chuyên Mỹ, Phú Xuyên, Hà Nội. Nhận đặt chế tác theo yêu cầu. Hotline/Zalo: 0936 419 168 – 0817 84 99 88."
-  />
-  <meta
-    name="keywords"
-    content="Đồ Gỗ Hùng Hồng, khảm trai Chuyên Mỹ, khảm ốc Phú Xuyên, đũa gỗ mỹ nghệ, trường kỷ khảm ốc, tủ chè khảm trai, tranh tứ quý khảm ốc, quà tặng làng nghề Chuyên Mỹ, OCOP Chuyên Mỹ"
-  />
-  <meta name="robots" content="index, follow" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đồ Gỗ Hùng Hồng - Chạm gỗ, khảm ốc, khảm trai làng nghề Chuyên Mỹ</title>
+<meta name="description" content="Đồ Gỗ Hùng Hồng: sản xuất, bán buôn, bán lẻ đũa gỗ, đồ gỗ chạm, khảm ốc, khảm trai và quà tặng tại làng nghề Chuyên Mỹ, Phú Xuyên, Hà Nội.">
+<meta name="custom-domain" content="">
+<meta name="theme-color" content="#4A2511">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style id="site-css">
+:root{
+  --bg:#FAF7F2;--card:#F2ECE1;--wood:#4A2511;--gold:#B47B2B;--ink:#231710;--ink2:#5C4B41;--line:#E3D8C6;
+  --radius:14px;--shadow:0 6px 20px rgba(74,37,17,.10);
+  --font:"Be Vietnam Pro","Plus Jakarta Sans","Segoe UI",Arial,sans-serif;--serif:"Playfair Display","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:var(--font);font-size:18px;line-height:1.65;color:var(--ink);background:var(--bg)}
+img{max-width:100%;display:block}
+a{color:var(--wood)}
+h1,h2,h3{font-family:var(--serif);color:var(--wood);line-height:1.25;margin:0 0 .6em}
+h1{font-size:clamp(2rem,7vw,3.4rem);letter-spacing:.02em}
+h2{font-size:clamp(1.6rem,5vw,2.3rem);text-align:center}
+h3{font-size:1.25rem}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.narrow{width:min(820px,100% - 32px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.skip{position:absolute;left:-999px;top:0;background:var(--wood);color:#fff;padding:10px 16px;z-index:100}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 
-  <!-- Open Graph / Social -->
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="vi_VN" />
-  <meta property="og:title" content="Đồ Gỗ Hùng Hồng – Nghệ Thuật Đồ Gỗ Chạm & Khảm Ốc Trai Truyền Thống" />
-  <meta
-    property="og:description"
-    content="Trực tiếp sản xuất – Bán buôn, bán lẻ nội thất gỗ cao cấp, tranh khảm nghệ thuật, đũa gỗ mỹ nghệ và quà tặng thủ công tinh xảo tại xã Chuyên Mỹ, Phú Xuyên, Hà Nội."
-  />
-  <meta property="og:image" content="assets/images/dai-dien-hung-hong.jpg" />
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:var(--wood);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.03em;font-size:1rem}
+.logo-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--wood);font-family:var(--serif);font-weight:700}
+.menu{display:none;gap:4px}
+.menu a{color:#F2ECE1;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:.95rem}
+.menu a:hover{background:rgba(255,255,255,.12)}
+.menu.open{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--wood);padding:8px 16px 16px;border-top:1px solid rgba(255,255,255,.2)}
+.menu.open a{padding:14px 10px;font-size:1.05rem}
+.site-header .btn-ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+@media(min-width:900px){.menu{display:flex}.menu-btn{display:none}}
 
-  <!-- Favicon SVG đồng bộ nhận diện -->
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%233B2314' stroke='%23C59B27' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='26' fill='%23DFBC5B'%3EHH%3C/text%3E%3C/svg%3E"
-  />
+/* Buttons */
+.btn{display:inline-block;line-height:1.35;min-height:50px;padding:13px 22px;border-radius:999px;border:2px solid transparent;font:600 1rem var(--font);text-decoration:none;cursor:pointer;text-align:center;transition:transform .15s,background .15s}
+.btn [data-bind]{white-space:nowrap}
+.lb-btn{padding:0}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--wood);color:#fff}
+.btn-primary:hover{background:#6a3519}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#9c6820}
+.btn-outline{background:transparent;color:var(--wood);border-color:var(--wood)}
+.btn-outline:hover{background:var(--card)}
+.btn-ghost{background:transparent;color:var(--wood);border-color:var(--line);min-height:44px;padding:8px 16px}
+.btn.big{min-height:60px;font-size:1.1rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.stack{display:grid;gap:12px}
 
-  <!-- Google Fonts Tiếng Việt: Playfair Display & Be Vietnam Pro -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap"
-    rel="stylesheet"
-  />
+/* Hero */
+.hero{background:linear-gradient(180deg,#F2ECE1,var(--bg));padding:36px 0 48px}
+.hero-grid{display:grid;gap:28px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;margin:0 0 8px}
+.lead{font-size:1.15rem;color:var(--ink2)}
+.hero-sites{list-style:none;padding:0;margin:16px 0;display:grid;gap:4px;color:var(--ink2)}
+.hero-call{margin-top:16px;font-weight:600}
+.hero-fig{margin:0}
+.hero-fig img{width:100%;height:auto;max-height:620px;aspect-ratio:1/1;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow);border:6px solid #fff}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.1fr .9fr}.hero{padding:60px 0 70px}}
 
-  <link rel="stylesheet" href="css/style.css" />
+/* Sections */
+.section{padding:56px 0}
+.section.alt{background:var(--card)}
+.sub{text-align:center;color:var(--ink2);margin:0 0 20px}
+.story{max-width:820px;margin:0 auto 32px;color:var(--ink2)}
+.mt-note{font-size:.9rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.alt .card{background:var(--bg)}
+.grid{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}.grid.two{grid-template-columns:repeat(2,1fr)}}
+.grid.two{grid-template-columns:1fr}
+@media(min-width:760px){.grid.two{grid-template-columns:repeat(2,1fr)}}
 
-  <!-- Schema.org LocalBusiness xác thực -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Đồ Gỗ Hùng Hồng",
-    "description": "Sản xuất – Bán buôn, bán lẻ Đũa gỗ – Đồ gỗ chạm, khảm ốc, trai – Các mặt hàng quà tặng; Nhận đặt hàng theo yêu cầu.",
-    "image": "assets/images/dai-dien-hung-hong.jpg",
-    "telephone": "+84936419168",
-    "email": "duagohunghong@gmail.com",
-    "taxID": "001179039831",
-    "address": [
-      {
-        "@type": "PostalAddress",
-        "streetAddress": "Đường Nhà Văn Hóa Thôn Thượng, xã Chuyên Mỹ",
-        "addressLocality": "Phú Xuyên",
-        "addressRegion": "Hà Nội",
-        "addressCountry": "VN"
-      },
-      {
-        "@type": "PostalAddress",
-        "streetAddress": "Khu trưng bày sản phẩm làng nghề Chuyên Mỹ (Thôn Trung)",
-        "addressLocality": "Phú Xuyên",
-        "addressRegion": "Hà Nội",
-        "addressCountry": "VN"
-      }
-    ]
-  }
-  </script>
+/* Product / gallery cards */
+.pcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.pimg{position:relative;aspect-ratio:4/3;background:var(--card);border:0;padding:0;width:100%;cursor:zoom-in;display:block}
+.pimg img{width:100%;height:100%;object-fit:cover}
+.noimg{display:grid;place-items:center;height:100%;text-align:center;padding:16px;color:var(--ink2);font-size:.95rem;background:repeating-linear-gradient(45deg,#F2ECE1,#F2ECE1 12px,#EBE3D3 12px,#EBE3D3 24px);cursor:default}
+.pbody{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pbody h3{margin:0;font-size:1.1rem}
+.pbody p{margin:0;color:var(--ink2);font-size:.95rem}
+.pbody .src{font-size:.8rem;font-style:italic}
+.tag{align-self:flex-start;background:var(--card);color:var(--wood);border-radius:999px;padding:2px 12px;font-size:.8rem;font-weight:600}
+.pbody .btn{margin-top:auto;min-height:44px}
+.gallery .pcard .pbody{gap:4px}
+
+/* Filters */
+.filters{display:grid;gap:14px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.chip{min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--wood);font:600 .95rem var(--font);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--wood);border-color:var(--wood);color:#fff}
+.search{display:block;max-width:480px;width:100%;margin:0 auto}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+
+/* Posts */
+.posts{display:grid;gap:16px}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.post h4{margin:0 0 4px;font-family:var(--serif);color:var(--wood);font-size:1.2rem}
+.post .date{font-size:.85rem;color:var(--ink2)}
+.post details summary{cursor:pointer;color:var(--gold);font-weight:600}
+.empty{text-align:center;color:var(--ink2);padding:24px;border:2px dashed var(--line);border-radius:var(--radius)}
+
+/* Steps & form */
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px;padding:0;margin:0 0 28px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps li{counter-increment:s;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:grid;gap:4px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#fff;font-weight:700}
+.steps span{color:var(--ink2);font-size:.95rem}
+.form{max-width:720px;margin:0 auto;display:grid;gap:14px}
+.field{display:grid;gap:6px}
+.field label{font-weight:600}
+.field small{font-weight:400;color:var(--ink2)}
+.hint{font-size:.9rem;color:var(--ink2)}
+.msg{font-size:.95rem;margin:4px 0;min-height:1.2em}
+.msg.ok{color:#2c6b34}.msg.warn{color:#9a5b00}.msg.err{color:#a1281b}
+
+/* FAQ */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;color:var(--wood)}
+details p{margin:10px 0 0;color:var(--ink2)}
+.contact-cta{margin-top:24px;justify-content:center}
+
+/* Footer */
+.site-footer{background:var(--wood);color:#F2ECE1;padding:28px 0;text-align:center;font-size:.95rem}
+.site-footer p{margin:4px 0}
+
+/* FAB */
+.fab{position:fixed;right:14px;bottom:14px;z-index:40;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+
+/* Panel */
+.overlay{position:fixed;inset:0;background:rgba(35,23,16,.55);z-index:60}
+.panel{position:fixed;top:0;right:0;bottom:0;width:min(560px,100%);background:var(--bg);z-index:61;overflow-y:auto;padding:16px 18px 40px;box-shadow:-8px 0 30px rgba(0,0,0,.3)}
+.panel[hidden],.overlay[hidden],.lightbox[hidden]{display:none}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:-16px;background:var(--bg);padding:10px 0;z-index:2}
+.panel-head h2{text-align:left;margin:0;font-size:1.3rem}
+.pstep{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-top:16px;display:grid;gap:12px}
+.pstep h3{display:flex;align-items:center;gap:10px;margin:0}
+.num{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#fff;font:700 1rem var(--font);flex:none}
+.paste{border:3px dashed var(--gold);border-radius:var(--radius);padding:26px 14px;text-align:center;background:var(--card);cursor:pointer}
+.paste:focus,.paste.active{background:#fff;border-style:solid}
+kbd{background:var(--wood);color:#fff;border-radius:6px;padding:1px 8px;font-size:.9em}
+.pending{display:grid;gap:12px;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--bg)}
+.pending img{max-height:220px;width:100%;object-fit:contain;background:#fff;border-radius:8px}
+.ulist{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.ulist li{display:flex;align-items:center;gap:10px;justify-content:space-between;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.95rem}
+.ulist img{width:48px;height:48px;object-fit:cover;border-radius:6px}
+.ulist .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.ulist button{min-height:40px;padding:4px 12px;border-radius:8px;border:1px solid #c9a89a;background:#fff;color:#a1281b;font:600 .9rem var(--font);cursor:pointer}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--card);padding:12px;border-radius:10px;font-size:.88rem;margin:10px 0 0}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(20,12,8,.94);display:flex;align-items:center;justify-content:center;padding:56px 12px 24px}
+.lightbox figure{margin:0;max-width:min(1100px,100%);text-align:center;color:#F2ECE1}
+.lightbox img{max-height:72vh;margin:0 auto;border-radius:8px}
+.lightbox figcaption{margin-top:12px;font-size:1rem}
+.lb-btn{position:absolute;width:52px;height:52px;border-radius:50%;border:2px solid rgba(255,255,255,.6);background:rgba(0,0,0,.4);color:#fff;font-size:1.8rem;cursor:pointer;display:grid;place-items:center;line-height:1}
+.lb-close{top:10px;right:10px}.lb-prev{left:8px;top:50%}.lb-next{right:8px;top:50%}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:80px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:100;max-width:90%;text-align:center;font-size:.95rem}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+</style>
 </head>
 <body>
+<a class="skip" href="#cau-chuyen">Bỏ qua đến nội dung</a>
 
-  <!-- TOP BAR THÔNG TIN XÁC THỰC -->
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <div class="topbar-left">
-        <span>❖ Làng nghề truyền thống Chuyên Mỹ • Phú Xuyên • Hà Nội | MST: 001179039831</span>
-      </div>
-      <div class="topbar-right">
-        <a href="tel:0936419168">📞 0936 419 168 – 0817 84 99 88</a>
-        <a href="mailto:duagohunghong@gmail.com">✉️ duagohunghong@gmail.com</a>
-      </div>
-    </div>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a class="logo" href="#trang-chu" aria-label="Đồ Gỗ Hùng Hồng - về đầu trang"><span class="logo-mark" aria-hidden="true">HH</span><span data-bind="name-upper">ĐỒ GỖ HÙNG HỒNG</span></a>
+    <nav id="menu" class="menu" aria-label="Menu chính">
+      <a href="#trang-chu">Trang chủ</a>
+      <a href="#cau-chuyen">Câu chuyện</a>
+      <a href="#bo-su-tap">Bộ sưu tập</a>
+      <a href="#khong-gian">Không gian</a>
+      <a href="#dat-hang">Đặt hàng</a>
+      <a href="#faq">Hỏi đáp</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+    <button class="btn btn-ghost menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
+</header>
 
-  <!-- STICKY HEADER & NAVIGATION (6 MỤC SITEMAP) -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#trang-chu" class="brand-logo" aria-label="Trang chủ Đồ Gỗ Hùng Hồng">
-        <div class="brand-emblem">HH</div>
-        <div class="brand-text-wrap">
-          <span class="brand-name">ĐỒ GỖ HÙNG HỒNG</span>
-          <span class="brand-sub">ĐŨA GỖ • ĐỒ GỖ CHẠM, KHẢM ỐC, TRAI</span>
-        </div>
-      </a>
-
-      <nav class="nav-menu" aria-label="Điều hướng chính">
-        <a href="#trang-chu" class="nav-link active">Trang chủ</a>
-        <a href="#lang-nghe" class="nav-link">Câu chuyện Làng nghề</a>
-        <a href="#san-pham" class="nav-link">Bộ sưu tập Sản phẩm</a>
-        <a href="#khong-gian" class="nav-link">Không gian Trưng bày</a>
-        <a href="#dat-hang" class="nav-link">Quy trình &amp; FAQ</a>
-        <a href="#lien-he" class="nav-link">Liên hệ &amp; Cơ sở</a>
-      </nav>
-
-      <div class="header-actions">
-        <a href="tel:0936419168" class="btn-header-call">
-          <span>📞</span>
-          <span>0936 419 168</span>
-        </a>
-        <button
-          type="button"
-          class="menu-toggle"
-          id="menu-toggle"
-          aria-label="Mở menu điều hướng"
-          aria-expanded="false"
-        >
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <div class="mobile-nav" id="mobile-nav">
-      <ul class="mobile-nav-list">
-        <li><a href="#trang-chu">1. Trang chủ</a></li>
-        <li><a href="#lang-nghe">2. Câu chuyện Làng nghề</a></li>
-        <li><a href="#san-pham">3. Bộ sưu tập Sản phẩm</a></li>
-        <li><a href="#khong-gian">4. Không gian Trưng bày</a></li>
-        <li><a href="#dat-hang">5. Quy trình Đặt hàng &amp; FAQ</a></li>
-        <li><a href="#lien-he">6. Liên hệ &amp; Cơ sở</a></li>
+<main>
+<section class="hero" id="trang-chu">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Làng nghề Chuyên Mỹ · Phú Xuyên · Hà Nội</p>
+      <h1 data-bind="name-upper">ĐỒ GỖ HÙNG HỒNG</h1>
+      <p class="lead">Nghề chạm gỗ, khảm ốc, khảm trai, đũa gỗ và quà tặng thủ công tại làng nghề Chuyên Mỹ, Phú Xuyên, Hà Nội. Nhận đặt hàng theo yêu cầu.</p>
+      <ul class="hero-sites">
+        <li><strong>Cơ sở 1:</strong> Thôn Thượng, Chuyên Mỹ</li>
+        <li><strong>Cơ sở 2:</strong> Khu trưng bày làng nghề, Thôn Trung</li>
       </ul>
-      <div class="mobile-nav-cta">
-        <a href="tel:0936419168" class="btn btn-primary-heritage">Gọi 0936 419 168</a>
-        <a href="https://zalo.me/0936419168" target="_blank" rel="noopener noreferrer" class="btn btn-zalo">Chat Zalo</a>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#bo-su-tap">Khám Phá Bộ Sưu Tập</a>
+        <a class="btn btn-gold" data-link="zalo1" href="https://zalo.me/0936419168" target="_blank" rel="noopener">Tư Vấn &amp; Đặt Hàng Zalo (<span data-bind="phone1">0936 419 168</span>)</a>
+        <button class="btn btn-outline" type="button" data-open-panel>Tự Điền Thông Tin &amp; Thêm Ảnh/Bài Viết</button>
       </div>
+      <p class="hero-call">Gọi ngay: <a data-link="tel1" href="tel:0936419168" data-bind="phone1">0936 419 168</a><span data-phone2-wrap> – <a data-link="tel2" href="tel:0817849988" data-bind="phone2">0817 84 99 88</a></span></p>
     </div>
-  </header>
-
-  <main>
-    <!-- ===================================================================
-         1. SPLIT-HERO SECTION (#trang-chu)
-         Lấy ảnh người đại diện làm trung tâm, giữ nguyên 100% ánh sáng & bố cục,
-         TUYỆT ĐỐI KHÔNG phủ lớp tối hay đặt chữ đè lên người đại diện!
-         =================================================================== -->
-    <section id="trang-chu" class="hero-section">
-      <div class="container">
-        <div class="hero-frame-border">
-          <span class="hero-corner tl" aria-hidden="true"></span>
-          <span class="hero-corner tr" aria-hidden="true"></span>
-          <span class="hero-corner bl" aria-hidden="true"></span>
-          <span class="hero-corner br" aria-hidden="true"></span>
-
-          <div class="hero-grid">
-            <!-- Cột bên trái: Thông điệp thương hiệu & CTA -->
-            <div class="hero-content">
-              <div class="hero-badge">
-                <span>✦</span>
-                <span>TINH HOA LÀNG NGHỀ CHUYÊN MỸ • PHÚ XUYÊN • HÀ NỘI</span>
-              </div>
-
-              <h1 class="hero-title">ĐỒ GỖ HÙNG HỒNG</h1>
-              <h2 class="hero-subtitle">Nghệ Thuật Đồ Gỗ Chạm &amp; Khảm Ốc Trai Truyền Thống</h2>
-
-              <p class="hero-desc">
-                Trực tiếp sản xuất – Bán buôn, bán lẻ nội thất gỗ cao cấp, tranh khảm nghệ thuật, đũa gỗ mỹ nghệ và quà tặng thủ công tinh xảo. Nhận chế tác theo yêu cầu.
-              </p>
-
-              <div class="hero-cta-group">
-                <a href="#san-pham" class="btn btn-primary-heritage">
-                  <span>Khám Phá Bộ Sưu Tập</span>
-                  <span aria-hidden="true">↓</span>
-                </a>
-                <button type="button" class="btn btn-outline-light" onclick="openQuickContactModal()">
-                  <span>Tư Vấn &amp; Đặt Hàng Ngay</span>
-                </button>
-              </div>
-
-              <div class="hero-quick-meta">
-                <div class="hero-meta-item">
-                  <span class="hero-meta-icon">📍</span>
-                  <span><strong>Cơ sở 1:</strong> Đường Nhà Văn Hóa Thôn Thượng – Chuyên Mỹ – Phú Xuyên – Hà Nội</span>
-                </div>
-                <div class="hero-meta-item">
-                  <span class="hero-meta-icon">🏛️</span>
-                  <span><strong>Cơ sở 2:</strong> Khu trưng bày sản phẩm làng nghề Chuyên Mỹ (Thôn Trung) – Phú Xuyên – Hà Nội</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Cột bên phải: Ảnh trung tâm chủ đạo nguyên bản 100% -->
-            <div class="hero-visual-wrap">
-              <div class="hero-photo-frame">
-                <div class="hero-photo-inner">
-                  <img
-                    src="assets/images/dai-dien-hung-hong.jpg"
-                    alt="Người đại diện Đồ Gỗ Hùng Hồng trong không gian trưng bày tác phẩm khảm ốc trai truyền thống"
-                    width="1280"
-                    height="1280"
-                    fetchpriority="high"
-                    onerror="handleImageError(this, 'dai-dien-hung-hong.jpg')"
-                  />
-                </div>
-              </div>
-              <div class="hero-photo-caption">
-                <span class="dot" aria-hidden="true"></span>
-                <span>Không gian trưng bày tác phẩm khảm ốc trai – Đồ Gỗ Hùng Hồng</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DẢI CAM KẾT UY TÍN (4 CỘT) -->
-    <section class="trust-ribbon" aria-label="Cam kết uy tín Đồ Gỗ Hùng Hồng">
-      <div class="container">
-        <div class="trust-grid">
-          <div class="trust-card">
-            <div class="trust-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>
-              </svg>
-            </div>
-            <div>
-              <h3 class="trust-title">Xưởng sản xuất trực tiếp</h3>
-              <p class="trust-desc">Chủ động từ khâu chọn phôi gỗ đến hoàn thiện, cam kết giá gốc tận xưởng tại Chuyên Mỹ.</p>
-            </div>
-          </div>
-
-          <div class="trust-card">
-            <div class="trust-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-              </svg>
-            </div>
-            <div>
-              <h3 class="trust-title">Nghệ nhân khảm ốc trai thủ công</h3>
-              <p class="trust-desc">Đường cưa lọng mảnh mai, tỉa nét sống động, sắc ốc xà cừ tự nhiên bền đẹp qua năm tháng.</p>
-            </div>
-          </div>
-
-          <div class="trust-card">
-            <div class="trust-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <rect x="1" y="3" width="15" height="13"></rect>
-                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
-                <circle cx="5.5" cy="18.5" r="2.5"></circle>
-                <circle cx="18.5" cy="18.5" r="2.5"></circle>
-              </svg>
-            </div>
-            <div>
-              <h3 class="trust-title">Bán buôn &amp; Bán lẻ toàn quốc</h3>
-              <p class="trust-desc">Nguồn cung đũa gỗ, đồ gỗ khảm và quà tặng ổn định cho đại lý, doanh nghiệp và gia đình.</p>
-            </div>
-          </div>
-
-          <div class="trust-card">
-            <div class="trust-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
-              </svg>
-            </div>
-            <div>
-              <h3 class="trust-title">Nhận đặt hàng theo yêu cầu</h3>
-              <p class="trust-desc">Chế tác theo kích thước riêng, mẫu tích cổ yêu thích hoặc khắc tên làm quà biếu trang trọng.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         2. CÂU CHUYỆN ĐỒ GỖ HÙNG HỒNG & LÀNG NGHỀ CHUYÊN MỸ (#lang-nghe)
-         Kết hợp 3 ảnh: bien-hieu-hung-hong.jpg, diem-du-lich-lang-nghe.jpg, khong-gian-den-long.jpg
-         =================================================================== -->
-    <section id="lang-nghe" class="story-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Di Sản Thủ Công Nghìn Năm</span>
-          <h2 class="section-title">Câu Chuyện Đồ Gỗ Hùng Hồng &amp; Làng Nghề Chuyên Mỹ</h2>
-          <div class="ornament-divider" aria-hidden="true">❖</div>
-          <p class="section-subtitle">
-            Gìn giữ và lan tỏa hồn cốt nghề chạm gỗ – khảm ốc trai truyền thống bên dòng sông Nhuệ, vùng đất trăm nghề Phú Xuyên – Hà Nội.
-          </p>
-        </div>
-
-        <div class="story-layout">
-          <div class="story-narrative">
-            <h3>Từ đôi bàn tay khéo léo nơi cái nôi khảm trai đất Bắc</h3>
-            <p>
-              Xã Chuyên Mỹ (huyện Phú Xuyên, TP. Hà Nội) từ lâu đã nức tiếng gần xa là cái nôi của nghệ thuật khảm trai, khảm ốc truyền thống Việt Nam. Trải qua bao thế hệ nối nghiệp, từ những mảnh vỏ trai, vỏ ốc tự nhiên thô mộc kết hợp cùng các thớ gỗ quý, người thợ Chuyên Mỹ đã kiên nhẫn cưa lọng, mài giũa, chạm khắc và tỉa nét để thổi hồn thành những tác phẩm lấp lánh ánh sắc ngũ sắc.
-            </p>
-            <p>
-              Sinh ra và gắn bó trọn vẹn với nghề quê hương, <strong>Đồ Gỗ Hùng Hồng</strong> chuyên sâu trong lĩnh vực <strong>Sản xuất – Bán buôn, bán lẻ Đũa gỗ – Đồ gỗ chạm, khảm ốc, trai – Các mặt hàng quà tặng</strong> và <strong>Nhận đặt hàng theo yêu cầu</strong>. Mỗi sản phẩm xuất xưởng – dù là đôi đũa gỗ mỹ nghệ dùng thường nhật trong bữa cơm sum họp, chiếc hộp trà quà biếu tinh tế, hay bộ trường kỷ, tủ chè, tranh tứ quý bề thế nơi gian khách – đều được chăm chút tỉ mỉ, chuẩn mực và bền vững.
-            </p>
-            <p>
-              Song hành cùng xưởng sản xuất tại <strong>Thôn Thượng</strong>, Đồ Gỗ Hùng Hồng còn hiện diện tại <strong>Khu trưng bày sản phẩm làng nghề Chuyên Mỹ (Thôn Trung)</strong>, trực tiếp đón tiếp du khách trong và ngoài nước, các thương nhân và quý khách hàng về thưởng lãm và kết nối giao thương.
-            </p>
-
-            <div class="ocop-highlight-box">
-              <strong>Gắn kết Điểm du lịch làng nghề &amp; Sản phẩm OCOP xã Chuyên Mỹ</strong>
-              <p>
-                Đồng hành cùng Điểm du lịch làng nghề – Trung tâm thiết kế sáng tạo, giới thiệu, quảng bá và bán sản phẩm làng nghề truyền thống, sản phẩm OCOP xã Chuyên Mỹ (UBND xã Chuyên Mỹ – HTX Nông nghiệp Phú Chuyên).
-              </p>
-            </div>
-          </div>
-
-          <div class="story-photos-grid">
-            <figure class="story-photo-card" onclick="openLightboxByFile('bien-hieu-hung-hong.jpg')">
-              <img
-                src="assets/images/bien-hieu-hung-hong.jpg"
-                alt="Biển hiệu cơ sở Đồ Gỗ Hùng Hồng tại Chuyên Mỹ, Phú Xuyên, Hà Nội"
-                loading="lazy"
-                onerror="handleImageError(this, 'bien-hieu-hung-hong.jpg')"
-              />
-              <figcaption class="story-photo-caption">
-                Biển hiệu cơ sở Đồ Gỗ Hùng Hồng – Sản xuất, bán buôn, bán lẻ đũa gỗ, đồ gỗ chạm khảm ốc trai &amp; quà tặng
-              </figcaption>
-            </figure>
-
-            <div class="story-photos-subgrid">
-              <figure class="story-photo-card" onclick="openLightboxByFile('diem-du-lich-lang-nghe.jpg')">
-                <img
-                  src="assets/images/diem-du-lich-lang-nghe.jpg"
-                  alt="Điểm du lịch làng nghề - Trung tâm thiết kế sáng tạo và sản phẩm OCOP xã Chuyên Mỹ"
-                  loading="lazy"
-                  onerror="handleImageError(this, 'diem-du-lich-lang-nghe.jpg')"
-                />
-                <figcaption class="story-photo-caption">
-                  Điểm du lịch làng nghề &amp; Trung tâm quảng bá sản phẩm truyền thống, OCOP xã Chuyên Mỹ
-                </figcaption>
-              </figure>
-
-              <figure class="story-photo-card" onclick="openLightboxByFile('khong-gian-den-long.jpg')">
-                <img
-                  src="assets/images/khong-gian-den-long.jpg"
-                  alt="Không gian đèn lồng bên hồ khu trưng bày làng nghề Chuyên Mỹ"
-                  loading="lazy"
-                  onerror="handleImageError(this, 'khong-gian-den-long.jpg')"
-                />
-                <figcaption class="story-photo-caption">
-                  Cảnh quan hàng đèn lồng truyền thống thơ mộng trước khu trưng bày làng nghề
-                </figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         3. BỘ SƯU TẬP SẢN PHẨM (#san-pham)
-         8 sản phẩm tiêu biểu + Bộ lọc danh mục + Tìm kiếm từ khóa + Modal + Hỏi Zalo
-         =================================================================== -->
-    <section id="san-pham" class="products-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Tinh Xảo Trong Từng Đường Nét</span>
-          <h2 class="section-title">Bộ Sưu Tập Sản Phẩm Tiêu Biểu</h2>
-          <div class="ornament-divider" aria-hidden="true">❖</div>
-          <p class="section-subtitle">
-            Cung cấp sỉ &amp; lẻ đa dạng dòng nội thất khảm ốc, tranh gỗ nghệ thuật, đũa gỗ cao cấp và quà tặng thủ công. Nhận chế tác mẫu mã và kích thước theo yêu cầu riêng.
-          </p>
-        </div>
-
-        <div class="products-toolbar">
-          <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Bộ lọc danh mục sản phẩm">
-            <!-- Rendered by js/main.js -->
-          </div>
-
-          <div class="search-box">
-            <span class="search-icon" aria-hidden="true">🔍</span>
-            <input
-              type="search"
-              id="product-search"
-              placeholder="Tìm sản phẩm (VD: trường kỷ, đũa gỗ, tứ quý...)"
-              aria-label="Tìm kiếm sản phẩm theo từ khóa"
-            />
-          </div>
-        </div>
-
-        <div class="products-grid" id="products-grid">
-          <!-- 8 sản phẩm được render từ js/data.js & js/main.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         4. KHÔNG GIAN TRƯNG BÀY GALLERY (#khong-gian)
-         Lưới 6 ảnh thực tế + Lightbox phóng to (Next/Prev/ESC)
-         =================================================================== -->
-    <section id="khong-gian" class="gallery-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Hình Ảnh Thực Tế Xác Thực</span>
-          <h2 class="section-title">Không Gian Trưng Bày &amp; Điểm Du Lịch Làng Nghề</h2>
-          <div class="ornament-divider" aria-hidden="true">❖</div>
-          <p class="section-subtitle">
-            Bấm vào từng bức ảnh để xem phóng to toàn màn hình không gian tác phẩm Đồ Gỗ Hùng Hồng và khuôn viên Khu trưng bày làng nghề Chuyên Mỹ.
-          </p>
-        </div>
-
-        <div class="gallery-grid" id="gallery-grid">
-          <!-- 6 ảnh thực tế được render kèm Lightbox từ js/main.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         5. QUY TRÌNH ĐẶT HÀNG, FAQ & BÁO GIÁ THÔNG MINH (#dat-hang)
-         =================================================================== -->
-    <section id="dat-hang" class="order-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Minh Bạch • Tận Tâm • Chuẩn Hẹn</span>
-          <h2 class="section-title">Quy Trình Chế Tác, Đặt Hàng &amp; Giải Đáp</h2>
-          <div class="ornament-divider" aria-hidden="true">❖</div>
-          <p class="section-subtitle">
-            Quy trình làm việc trực tiếp cùng xưởng Đồ Gỗ Hùng Hồng giúp quý khách an tâm tuyệt đối về chất gỗ, sắc ốc xà cừ và tiến độ bàn giao.
-          </p>
-        </div>
-
-        <!-- Quy trình 4 bước -->
-        <div class="process-grid">
-          <div class="process-step">
-            <span class="step-number">01</span>
-            <h3>Tiếp nhận &amp; Tư vấn mẫu</h3>
-            <p>Trao đổi nhu cầu mua lẻ, lấy sỉ hoặc đặt chế tác riêng qua Hotline/Zalo; tư vấn kích thước, tích khảm và báo giá gốc tại xưởng.</p>
-          </div>
-          <div class="process-step">
-            <span class="step-number">02</span>
-            <h3>Tuyển gỗ &amp; Chọn ốc trai</h3>
-            <p>Lựa phôi gỗ tự nhiên khô chuẩn, tuyển vỏ ốc xà cừ – vỏ trai có độ ánh sắc đẹp phù hợp với từng dòng sản phẩm.</p>
-          </div>
-          <div class="process-step">
-            <span class="step-number">03</span>
-            <h3>Chạm khắc &amp; Khảm thủ công</h3>
-            <p>Nghệ nhân Chuyên Mỹ trực tiếp đục chạm, cưa lọng, gắn khảm, tỉa nét và hoàn thiện bề mặt; cập nhật hình ảnh thực tế qua Zalo.</p>
-          </div>
-          <div class="process-step">
-            <span class="step-number">04</span>
-            <h3>Nghiệm thu &amp; Giao toàn quốc</h3>
-            <p>Kiểm tra kỹ lưỡng từng chi tiết, bọc lót chống sốc an toàn và vận chuyển tận nơi trên toàn quốc.</p>
-          </div>
-        </div>
-
-        <!-- Cột đôi: Form tạo yêu cầu báo giá thông minh & FAQ Accordion -->
-        <div class="order-dual-layout">
-          <!-- Form báo giá thông minh (Client-side) -->
-          <div class="quote-form-card" id="form-bao-gia">
-            <h3>Tạo Yêu Cầu Báo Giá &amp; Đặt Hàng Nhanh</h3>
-            <p class="quote-form-sub">
-              Điền thông tin bên dưới, hệ thống tự động soạn sẵn nội dung để quý khách gửi thẳng qua Zalo <strong>0936 419 168</strong> hoặc Email xưởng.
-            </p>
-
-            <form id="quote-form" onsubmit="return false;">
-              <div class="form-group">
-                <label for="quote-product">Chọn sản phẩm quan tâm</label>
-                <select id="quote-product" class="form-control"></select>
-              </div>
-
-              <div class="form-group">
-                <label for="quote-type">Hình thức đặt hàng</label>
-                <select id="quote-type" class="form-control">
-                  <option value="Mua lẻ sử dụng / Trưng bày gia đình">Mua lẻ sử dụng / Trưng bày gia đình</option>
-                  <option value="Đặt chế tác riêng theo kích thước yêu cầu">Đặt chế tác riêng theo kích thước yêu cầu</option>
-                  <option value="Lấy sỉ / Bán buôn cho đại lý, cửa hàng">Lấy sỉ / Bán buôn cho đại lý, cửa hàng</option>
-                  <option value="Đặt quà tặng doanh nghiệp / Quà tặng sự kiện">Đặt quà tặng doanh nghiệp / Quà tặng sự kiện</option>
-                </select>
-              </div>
-
-              <div class="form-row-2">
-                <div class="form-group">
-                  <label for="quote-name">Họ và tên quý khách *</label>
-                  <input type="text" id="quote-name" class="form-control" placeholder="VD: Anh Minh / Chị Lan" required />
-                </div>
-                <div class="form-group">
-                  <label for="quote-phone">Số điện thoại / Zalo *</label>
-                  <input type="tel" id="quote-phone" class="form-control" placeholder="VD: 0912 345 678" required />
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="quote-note">Ghi chú kích thước, số lượng hoặc địa chỉ nhận hàng</label>
-                <textarea
-                  id="quote-note"
-                  rows="3"
-                  class="form-control"
-                  placeholder="VD: Cần tư vấn kích thước phòng khách 25m2, giao về Hà Nội..."
-                ></textarea>
-              </div>
-
-              <div class="quote-preview-box">
-                <div class="quote-preview-label">Xem trước tin nhắn tự động tạo:</div>
-                <div class="quote-preview-text" id="quote-preview-text"></div>
-              </div>
-
-              <div class="quote-actions">
-                <button type="button" id="btn-quote-zalo" class="btn btn-zalo btn-full-span">
-                  <span>💬 Mở Zalo Gửi Yêu Cầu Ngay (0936 419 168)</span>
-                </button>
-                <button type="button" id="btn-quote-email" class="btn btn-primary-heritage">
-                  <span>✉️ Gửi qua Email</span>
-                </button>
-                <button type="button" id="btn-quote-copy" class="btn btn-outline-wood">
-                  <span>📋 Sao Chép Nhanh</span>
-                </button>
-              </div>
-            </form>
-          </div>
-
-          <!-- FAQ Accordion -->
-          <div class="faq-card-wrap">
-            <h3>Câu Hỏi Thường Gặp (FAQ)</h3>
-            <p class="quote-form-sub">
-              Giải đáp chi tiết về chất gỗ, ốc xà cừ tự nhiên, thời gian chế tác, giao nhận toàn quốc và chính sách giá sỉ.
-            </p>
-            <div class="faq-list" id="faq-list">
-              <!-- Rendered by js/main.js -->
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         6. LIÊN HỆ & CƠ SỞ (#lien-he)
-         =================================================================== -->
-    <section id="lien-he" class="contact-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Kết Nối Trực Tiếp Cùng Xưởng</span>
-          <h2 class="section-title">Hệ Thống Cơ Sở &amp; Thông Tin Liên Hệ</h2>
-          <div class="ornament-divider" aria-hidden="true">❖</div>
-          <p class="section-subtitle">
-            Kính mời quý khách, đối tác và đoàn tham quan ghé thăm trực tiếp xưởng sản xuất và không gian trưng bày của Đồ Gỗ Hùng Hồng tại xã Chuyên Mỹ, Phú Xuyên, Hà Nội.
-          </p>
-        </div>
-
-        <div class="contact-grid">
-          <!-- Thẻ Liên hệ trực tiếp -->
-          <div class="contact-card highlight">
-            <h3>ĐỒ GỖ HÙNG HỒNG</h3>
-            <div class="contact-info-list">
-              <div class="contact-info-item">
-                <span class="contact-badge-icon">📞</span>
-                <div>
-                  <div style="font-size: 0.82rem; opacity: 0.85;">Điện thoại / Zalo tư vấn 24/7:</div>
-                  <div style="font-size: 1.08rem; font-weight: 700;">
-                    <a href="tel:0936419168">0936 419 168</a> – <a href="tel:0817849988">0817 84 99 88</a>
-                  </div>
-                </div>
-              </div>
-
-              <div class="contact-info-item">
-                <span class="contact-badge-icon">✉️</span>
-                <div>
-                  <div style="font-size: 0.82rem; opacity: 0.85;">Hộp thư điện tử (Email):</div>
-                  <div style="font-weight: 600;">
-                    <a href="mailto:duagohunghong@gmail.com">duagohunghong@gmail.com</a>
-                  </div>
-                </div>
-              </div>
-
-              <div class="contact-info-item">
-                <span class="contact-badge-icon">🏛️</span>
-                <div>
-                  <div style="font-size: 0.82rem; opacity: 0.85;">Mã số thuế đăng ký:</div>
-                  <div style="font-weight: 700; color: var(--gold-soft);">001179039831</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cơ sở 1 -->
-          <div class="contact-card">
-            <span class="branch-tag">Cơ sở 1 • Xưởng &amp; Giao dịch</span>
-            <h3>Thôn Thượng – Xã Chuyên Mỹ</h3>
-            <p style="color: var(--text-muted); font-size: 0.95rem;">
-              <strong>Địa chỉ:</strong> Đường Nhà Văn Hóa Thôn Thượng – Chuyên Mỹ – Phú Xuyên – Hà Nội.
-            </p>
-            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 8px;">
-              Trực tiếp sản xuất đũa gỗ, đồ gỗ chạm, khảm ốc, trai, hàng quà tặng và tiếp nhận đơn đặt chế tác sỉ &amp; lẻ theo yêu cầu.
-            </p>
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=Thon+Thuong+Chuyen+My+Phu+Xuyen+Ha+Noi"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="map-link"
-            >
-              <span>📍 Xem chỉ đường trên Google Maps →</span>
-            </a>
-          </div>
-
-          <!-- Cơ sở 2 -->
-          <div class="contact-card">
-            <span class="branch-tag">Cơ sở 2 • Gian trưng bày làng nghề</span>
-            <h3>Khu Trưng Bày Làng Nghề (Thôn Trung)</h3>
-            <p style="color: var(--text-muted); font-size: 0.95rem;">
-              <strong>Địa chỉ:</strong> Khu trưng bày sản phẩm làng nghề Chuyên Mỹ (Thôn Trung) – Phú Xuyên – Hà Nội.
-            </p>
-            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 8px;">
-              Thuộc Điểm du lịch làng nghề – Trung tâm thiết kế sáng tạo, giới thiệu, quảng bá và bán sản phẩm làng nghề truyền thống, sản phẩm OCOP xã Chuyên Mỹ.
-            </p>
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=Khu+trung+bay+san+pham+lang+nghe+Chuyen+My+Phu+Xuyen+Ha+Noi"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="map-link"
-            >
-              <span>📍 Xem chỉ đường trên Google Maps →</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- CHÂN TRANG (FOOTER) -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h3 class="footer-title">ĐỒ GỖ HÙNG HỒNG</h3>
-          <p style="font-size: 0.92rem; margin-bottom: 10px;">
-            Sản xuất – Bán buôn, bán lẻ Đũa gỗ – Đồ gỗ chạm, khảm ốc, trai – Các mặt hàng quà tặng; Nhận đặt hàng theo yêu cầu.
-          </p>
-          <p style="font-size: 0.85rem; color: #CBBBA8;">
-            Điểm du lịch làng nghề – Trung tâm thiết kế sáng tạo, giới thiệu, quảng bá và bán sản phẩm làng nghề truyền thống, sản phẩm OCOP xã Chuyên Mỹ (UBND xã Chuyên Mỹ – HTX Nông nghiệp Phú Chuyên).
-          </p>
-        </div>
-
-        <div>
-          <h4 class="footer-title" style="font-size: 1.08rem;">Liên Kết Nhanh</h4>
-          <ul class="footer-links" style="font-size: 0.9rem;">
-            <li><a href="#trang-chu">Trang chủ</a></li>
-            <li><a href="#lang-nghe">Câu chuyện Làng nghề Chuyên Mỹ</a></li>
-            <li><a href="#san-pham">Bộ sưu tập Sản phẩm</a></li>
-            <li><a href="#khong-gian">Không gian Trưng bày</a></li>
-            <li><a href="#dat-hang">Quy trình Đặt hàng &amp; Báo giá</a></li>
-          </ul>
-        </div>
-
-        <div style="font-size: 0.9rem;">
-          <h4 class="footer-title" style="font-size: 1.08rem;">Thông Tin Xác Thực</h4>
-          <p style="margin-bottom: 6px;"><strong>CS1:</strong> Đường Nhà Văn Hóa Thôn Thượng – Chuyên Mỹ – Phú Xuyên – Hà Nội</p>
-          <p style="margin-bottom: 6px;"><strong>CS2:</strong> Khu trưng bày sản phẩm làng nghề Chuyên Mỹ (Thôn Trung) – Phú Xuyên – Hà Nội</p>
-          <p style="margin-bottom: 6px;"><strong>ĐT / Zalo:</strong> 0936 419 168 – 0817 84 99 88</p>
-          <p style="margin-bottom: 6px;"><strong>Email:</strong> duagohunghong@gmail.com</p>
-          <p><strong>Mã số thuế:</strong> 001179039831</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>© Đồ Gỗ Hùng Hồng – Làng nghề truyền thống Chuyên Mỹ, Phú Xuyên, Hà Nội.</span>
-        <span>Giữ trọn chữ Tín &amp; Tinh hoa thủ công Việt Nam.</span>
-      </div>
-    </div>
-  </footer>
-
-  <!-- MODAL XEM CHI TIẾT SẢN PHẨM -->
-  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-label="Chi tiết sản phẩm">
-    <div class="modal-dialog">
-      <button type="button" class="modal-close" onclick="closeProductModal()" aria-label="Đóng cửa sổ">✕</button>
-      <div id="product-modal-content"></div>
-    </div>
+    <figure class="hero-fig">
+      <img id="heroImg" src="./assets/images/dai-dien-hung-hong.jpg" alt="Bộ sưu tập tranh, đĩa và sập khảm trai, khảm ốc tại khu trưng bày làng nghề Chuyên Mỹ" width="1280" height="1280">
+    </figure>
   </div>
+</section>
 
-  <!-- MODAL LIÊN HỆ NHANH / ZALO (TỪ NÚT PHỤ HERO SECTION) -->
-  <div class="modal-backdrop" id="quick-contact-modal" role="dialog" aria-modal="true" aria-label="Tư vấn và đặt hàng nhanh">
-    <div class="modal-dialog modal-sm" style="padding: 28px 24px;">
-      <button type="button" class="modal-close" onclick="closeQuickContactModal()" aria-label="Đóng cửa sổ">✕</button>
-      <span class="section-eyebrow" style="margin-bottom: 10px;">Kết Nối Trực Tiếp Xưởng</span>
-      <h3 style="font-family: var(--font-heading); font-size: 1.55rem; color: var(--wood-dark); margin-bottom: 8px;">
-        Tư Vấn &amp; Đặt Hàng Đồ Gỗ Hùng Hồng
-      </h3>
-      <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 20px;">
-        Quý khách có thể nhắn Zalo hoặc gọi trực tiếp để nhận ảnh/video thực tế tại xưởng, báo giá bán lẻ, báo giá sỉ hoặc đặt chế tác theo yêu cầu:
-      </p>
-      <div style="display: flex; flex-direction: column; gap: 10px;">
-        <a href="https://zalo.me/0936419168" target="_blank" rel="noopener noreferrer" class="btn btn-zalo">
-          💬 Chat Zalo Chính: 0936 419 168
-        </a>
-        <a href="https://zalo.me/0817849988" target="_blank" rel="noopener noreferrer" class="btn btn-wood">
-          💬 Chat Zalo Phụ: 0817 84 99 88
-        </a>
-        <a href="tel:0936419168" class="btn btn-primary-heritage">
-          📞 Gọi Điện Trực Tiếp: 0936 419 168
-        </a>
-        <a
-          href="#form-bao-gia"
-          onclick="closeQuickContactModal()"
-          class="btn btn-outline-wood"
-        >
-          📝 Điền Form Tạo Yêu Cầu Báo Giá Thông Minh
-        </a>
+<section class="section" id="cau-chuyen">
+  <div class="wrap">
+    <h2>Câu Chuyện Làng Nghề &amp; Bài Viết</h2>
+    <div class="story">
+      <p>Chuyên Mỹ (Phú Xuyên, Hà Nội) là làng nghề truyền thống nổi tiếng với nghề chạm khắc, khảm ốc, khảm trai trên gỗ. <strong data-bind="name">Đồ Gỗ Hùng Hồng</strong> sản xuất, bán buôn, bán lẻ đũa gỗ, đồ gỗ chạm, khảm ốc, khảm trai và các mặt hàng quà tặng, đồng thời nhận đặt hàng theo yêu cầu.</p>
+      <p>Cơ sở gắn với <strong>Điểm du lịch làng nghề</strong> (Thôn Trung), nơi là Trung tâm thiết kế sáng tạo, giới thiệu, quảng bá và bán sản phẩm làng nghề truyền thống, sản phẩm OCOP xã Chuyên Mỹ (UBND xã Chuyên Mỹ – HTX Nông nghiệp Phú Chuyên), cùng xưởng tại Thôn Thượng.</p>
+      <p class="mt-note">Mã số thuế: 001179039831</p>
+    </div>
+    <h3>Bài viết mới</h3>
+    <div id="posts" class="posts" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="section alt" id="bo-su-tap">
+  <div class="wrap">
+    <h2>Bộ Sưu Tập Sản Phẩm</h2>
+    <p class="sub">Giá bán: <strong id="priceText">Liên hệ báo giá trực tiếp tại xưởng</strong></p>
+    <div class="filters">
+      <div id="filterBtns" class="chips" role="group" aria-label="Lọc theo danh mục"></div>
+      <label class="search"><span class="sr">Tìm sản phẩm</span><input id="search" type="search" placeholder="Gõ tên sản phẩm cần tìm…"></label>
+    </div>
+    <p id="resultInfo" class="sub" aria-live="polite"></p>
+    <div id="productGrid" class="grid"></div>
+  </div>
+</section>
+
+<section class="section" id="khong-gian">
+  <div class="wrap">
+    <h2>Không Gian Trưng Bày &amp; Điểm Du Lịch Làng Nghề</h2>
+    <p class="sub">Bấm vào ảnh để xem phóng to.</p>
+    <div id="galleryGrid" class="grid gallery"></div>
+  </div>
+</section>
+
+<section class="section alt" id="dat-hang">
+  <div class="wrap">
+    <h2>Quy Trình Đặt Hàng &amp; Báo Giá</h2>
+    <ol class="steps">
+      <li><strong>Chọn mẫu</strong><span>Xem bộ sưu tập hoặc gửi ảnh mẫu bạn thích.</span></li>
+      <li><strong>Gửi yêu cầu</strong><span>Điền biểu mẫu bên dưới, gửi qua Zalo hoặc Email.</span></li>
+      <li><strong>Nhận báo giá</strong><span>Xưởng báo giá trực tiếp, thống nhất kích thước, chất liệu.</span></li>
+      <li><strong>Sản xuất &amp; giao hàng</strong><span>Chế tác theo yêu cầu, đóng gói chống sốc, giao tận nơi.</span></li>
+    </ol>
+    <form id="quoteForm" class="card form" novalidate>
+      <div class="field"><label for="qName">Họ tên của bạn</label><input id="qName" autocomplete="name"></div>
+      <div class="field"><label for="qPhone">Số điện thoại / Zalo của bạn</label><input id="qPhone" inputmode="tel" autocomplete="tel"></div>
+      <div class="field"><label for="qProduct">Sản phẩm quan tâm</label><select id="qProduct"></select></div>
+      <div class="field"><label for="qNote">Yêu cầu (kích thước, số lượng, địa chỉ nhận…)</label><textarea id="qNote" rows="4"></textarea></div>
+      <div class="cta-row">
+        <button class="btn btn-gold" type="button" id="qZalo">Gửi Qua Zalo</button>
+        <button class="btn btn-primary" type="button" id="qMail">Gửi Qua Email</button>
+        <button class="btn btn-outline" type="button" id="qCopy">Sao Chép Nội Dung</button>
       </div>
-    </div>
+      <p class="hint">Zalo không tự điền sẵn tin nhắn: nút Zalo sẽ sao chép nội dung và mở Zalo, bạn chỉ cần dán (Ctrl + V) rồi gửi.</p>
+    </form>
   </div>
+</section>
 
-  <!-- LIGHTBOX XEM ẢNH PHÓNG TO (NEXT / PREV / ESC) -->
-  <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="Trình xem ảnh phóng to">
-    <div class="lightbox-topbar">
-      <span id="lightbox-counter">Ảnh 1 / 6</span>
-      <button type="button" class="modal-close" style="position: static;" onclick="closeLightbox()" aria-label="Đóng trình xem ảnh">✕</button>
-    </div>
-
-    <div class="lightbox-stage">
-      <button type="button" class="lightbox-nav prev" onclick="prevLightbox()" aria-label="Ảnh trước">❮</button>
-      <img id="lightbox-img" src="" alt="" />
-      <button type="button" class="lightbox-nav next" onclick="nextLightbox()" aria-label="Ảnh tiếp theo">❯</button>
-    </div>
-
-    <div class="lightbox-caption-box">
-      <h4 id="lightbox-title"></h4>
-      <p id="lightbox-caption"></p>
-    </div>
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <h2>Câu Hỏi Thường Gặp</h2>
+    <details><summary>Giá sản phẩm là bao nhiêu?</summary><p>Mỗi sản phẩm làm thủ công, giá tùy kích thước, chất liệu và độ phức tạp. Vui lòng liên hệ báo giá trực tiếp tại xưởng.</p></details>
+    <details><summary>Có nhận làm theo yêu cầu không?</summary><p>Có. Xưởng nhận đặt hàng theo yêu cầu: gửi ảnh mẫu, kích thước và số lượng qua Zalo.</p></details>
+    <details><summary>Mua buôn và mua lẻ có được không?</summary><p>Có. Cơ sở sản xuất, bán buôn và bán lẻ đũa gỗ, đồ gỗ chạm, khảm ốc, khảm trai, quà tặng.</p></details>
+    <details><summary>Có thể đến xem trực tiếp ở đâu?</summary><p>Tại xưởng Thôn Thượng hoặc Khu trưng bày sản phẩm làng nghề Chuyên Mỹ (Thôn Trung), Phú Xuyên, Hà Nội. Nên gọi trước để được đón tiếp.</p></details>
+    <details><summary>Tôi không rành máy tính, làm sao thêm ảnh và bài viết của mình?</summary><p>Bấm nút “Tự Điền Thông Tin &amp; Thêm Ảnh/Bài Viết”, làm theo 4 bước, rồi bấm tải file index.html gửi cho anh.</p></details>
   </div>
+</section>
 
-  <!-- FLOATING ACTION BUTTONS (HOTLINE, ZALO, SCROLL TOP) -->
-  <div class="floating-actions" aria-label="Công cụ liên hệ nổi">
-    <button type="button" id="btn-scroll-top" class="fab-btn fab-top" aria-label="Cuộn lên đầu trang" title="Lên đầu trang">
-      ↑
-    </button>
-    <a
-      href="https://zalo.me/0936419168"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="fab-btn fab-zalo"
-      aria-label="Chat Zalo Đồ Gỗ Hùng Hồng"
-    >
-      <span>💬</span>
-      <span>Chat Zalo</span>
-    </a>
-    <a href="tel:0936419168" class="fab-btn fab-call" aria-label="Gọi Hotline 0936 419 168">
-      <span>📞</span>
-      <span>0936 419 168</span>
-    </a>
+<section class="section alt" id="lien-he">
+  <div class="wrap">
+    <h2>Liên Hệ &amp; 2 Cơ Sở</h2>
+    <div class="grid two">
+      <article class="card"><h3>Cơ sở 1 – Xưởng &amp; giao dịch</h3><p data-bind="address1">Đường Nhà Văn Hóa Thôn Thượng – Chuyên Mỹ – Phú Xuyên – Hà Nội.</p><a class="btn btn-outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Thon+Thuong+Chuyen+My+Phu+Xuyen+Ha+Noi">Xem bản đồ</a></article>
+      <article class="card"><h3>Cơ sở 2 – Khu trưng bày làng nghề</h3><p>Khu trưng bày sản phẩm làng nghề Chuyên Mỹ (Thôn Trung) – Phú Xuyên – Hà Nội. Điểm du lịch làng nghề, Trung tâm thiết kế sáng tạo, sản phẩm OCOP xã Chuyên Mỹ.</p><a class="btn btn-outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Khu+trung+bay+san+pham+lang+nghe+Chuyen+My+Phu+Xuyen+Ha+Noi">Xem bản đồ</a></article>
+    </div>
+    <div class="cta-row contact-cta">
+      <a class="btn btn-primary" data-link="tel1" href="tel:0936419168">Gọi <span data-bind="phone1">0936 419 168</span></a>
+      <a class="btn btn-gold" data-link="zalo1" target="_blank" rel="noopener" href="https://zalo.me/0936419168">Zalo <span data-bind="phone1">0936 419 168</span></a>
+      <span data-phone2-wrap class="cta-row">
+        <a class="btn btn-primary" data-link="tel2" href="tel:0817849988">Gọi <span data-bind="phone2">0817 84 99 88</span></a>
+        <a class="btn btn-gold" data-link="zalo2" target="_blank" rel="noopener" href="https://zalo.me/0817849988">Zalo <span data-bind="phone2">0817 84 99 88</span></a>
+      </span>
+      <a class="btn btn-outline" data-link="mail" href="mailto:duagohunghong@gmail.com"><span data-bind="email">duagohunghong@gmail.com</span></a>
+    </div>
+    <p id="domainLine" class="sub" hidden></p>
   </div>
+</section>
+</main>
 
-  <!-- TOAST THÔNG BÁO -->
-  <div class="toast-notification" id="toast" role="status" aria-live="polite"></div>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong data-bind="name-upper">ĐỒ GỖ HÙNG HỒNG</strong> · Chuyên Mỹ – Phú Xuyên – Hà Nội · MST 001179039831</p>
+    <p>Sản xuất – Bán buôn, bán lẻ Đũa gỗ – Đồ gỗ chạm, khảm ốc, trai – Quà tặng · Nhận đặt hàng theo yêu cầu</p>
+  </div>
+</footer>
 
-  <!-- SCRIPTS -->
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
+<button class="fab btn btn-gold" type="button" data-open-panel>✍ Tự Điền Thông Tin</button>
+
+<!-- ====== BẢNG ĐIỀN NHANH ====== -->
+<div id="overlay" class="overlay" hidden></div>
+<aside id="panel" class="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle" hidden>
+  <div class="panel-head">
+    <h2 id="panelTitle">Điền Nhanh &amp; Xuất index.html</h2>
+    <button class="btn btn-ghost" type="button" id="panelClose" aria-label="Đóng bảng">✕ Đóng</button>
+  </div>
+  <p class="hint">Điền như điền phiếu thông tin. Mọi thay đổi hiện ngay trên trang phía sau.</p>
+
+  <section class="pstep">
+    <h3><span class="num">1</span> Điền thông tin &amp; dán tên miền</h3>
+    <div class="field"><label for="fName">Tên thương hiệu / Cửa hàng</label><input id="fName" placeholder="Đồ Gỗ Hùng Hồng"></div>
+    <div class="field"><label for="fPhone">Số điện thoại / Zalo</label><input id="fPhone" inputmode="tel" placeholder="0936 419 168"></div>
+    <div class="field"><label for="fEmail">Email</label><input id="fEmail" type="email" placeholder="duagohunghong@gmail.com"></div>
+    <div class="field"><label for="fAddress">Địa chỉ</label><input id="fAddress" placeholder="Thôn Thượng, Chuyên Mỹ, Phú Xuyên, Hà Nội"></div>
+    <div class="field"><label for="fDomain">Tên miền muốn dùng <small>(ví dụ: tenmiencuakhach.vn – chỉ cần dán vào đây)</small></label><input id="fDomain" placeholder="tenmiencuakhach.vn" autocapitalize="off" autocomplete="off"></div>
+    <p id="domainMsg" class="msg" aria-live="polite"></p>
+    <details id="dnsBox" hidden><summary>Hướng dẫn gắn tên miền (dành cho người quản trị)</summary><pre id="dnsText"></pre></details>
+  </section>
+
+  <section class="pstep">
+    <h3><span class="num">2</span> Dán hoặc chọn ảnh mới</h3>
+    <div id="pasteZone" class="paste" tabindex="0" role="button" aria-label="Bấm vào đây rồi nhấn Ctrl V để dán ảnh">Bấm vào đây rồi nhấn <kbd>Ctrl</kbd> + <kbd>V</kbd> để dán ảnh vừa sao chép</div>
+    <div class="cta-row"><label class="btn btn-outline" for="fFile">Chọn ảnh từ máy tính</label><input id="fFile" type="file" accept="image/*" multiple hidden></div>
+    <div id="pending" class="pending" hidden>
+      <img id="pendingImg" alt="Ảnh vừa chọn, chờ thêm vào trang">
+      <div class="field"><label for="fImgName">Tên ảnh / Tên sản phẩm</label><input id="fImgName"></div>
+      <div class="field"><label for="fImgSection">Đưa ảnh vào mục</label><select id="fImgSection"><option value="products">Bộ sưu tập sản phẩm</option><option value="gallery">Không gian trưng bày</option></select></div>
+      <div class="field" id="catField"><label for="fImgCat">Danh mục</label><select id="fImgCat"></select></div>
+      <div class="cta-row"><button class="btn btn-primary" type="button" id="addImg">Thêm Ảnh Vào Trang</button><button class="btn btn-ghost" type="button" id="skipImg">Bỏ ảnh này</button></div>
+      <p class="hint" id="queueInfo"></p>
+    </div>
+    <ul id="userImgs" class="ulist"></ul>
+  </section>
+
+  <section class="pstep">
+    <h3><span class="num">3</span> Thêm bài viết mới</h3>
+    <div class="field"><label for="pTitle">Tiêu đề bài viết</label><input id="pTitle"></div>
+    <div class="field"><label for="pSummary">Tóm tắt ngắn</label><input id="pSummary"></div>
+    <div class="field"><label for="pBody">Nội dung bài viết</label><textarea id="pBody" rows="6"></textarea></div>
+    <button class="btn btn-primary" type="button" id="addPost">Thêm Bài Viết Ngay</button>
+    <ul id="userPosts" class="ulist"></ul>
+  </section>
+
+  <section class="pstep">
+    <h3><span class="num">4</span> Chỉ 1 cú bấm để xuất &amp; gửi cho anh</h3>
+    <div class="stack">
+      <button class="btn btn-gold big" type="button" id="dlBtn">Tải File index.html Hoàn Chỉnh</button>
+      <button class="btn btn-primary big" type="button" id="copyAll">Copy Toàn Bộ Nội Dung / Mã Đã Điền</button>
+      <button class="btn btn-outline" type="button" id="resetBtn">Khôi Phục Mặc Định</button>
+    </div>
+    <p id="sizeInfo" class="msg" aria-live="polite"></p>
+    <p class="hint">Trình duyệt không tự gửi file đi. Sau khi tải xong, bạn gửi file <strong>index.html</strong> cho anh qua Zalo, hoặc bấm “Copy” rồi dán vào tin nhắn.</p>
+  </section>
+</aside>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh lớn" hidden>
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="Đóng">✕</button>
+  <button class="lb-btn lb-prev" type="button" id="lbPrev" aria-label="Ảnh trước">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-btn lb-next" type="button" id="lbNext" aria-label="Ảnh sau">›</button>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="site-data">
+{
+  "_ghi_chu": "Nguồn: ảnh thực tế và biển hiệu của Đồ Gỗ Hùng Hồng. Không ghi giá bán. Mục image = null nghĩa là CHƯA có ảnh, cần bổ sung vào assets/images/.",
+  "hero": {
+    "src": "./assets/images/dai-dien-hung-hong.jpg",
+    "alt": "Bộ sưu tập tranh, đĩa và sập khảm trai, khảm ốc tại khu trưng bày làng nghề Chuyên Mỹ"
+  },
+  "gallery": [
+    {
+      "id": "bien-hieu",
+      "src": "./assets/images/bien-hieu-hung-hong.jpg",
+      "name": "Biển hiệu cơ sở Thôn Thượng",
+      "caption": "Biển hiệu: Đũa gỗ - Đồ gỗ chạm, khảm ốc, trai - Các mặt hàng quà tặng (sản xuất, bán buôn, bán lẻ)."
+    },
+    {
+      "id": "cong-chao",
+      "src": "./assets/images/cong-chao-festival.jpg",
+      "name": "Cổng chào Điểm du lịch làng nghề",
+      "caption": "Cổng chào Điểm du lịch làng nghề - Trung tâm trưng bày sản phẩm làng nghề truyền thống, sản phẩm OCOP xã Chuyên Mỹ."
+    },
+    {
+      "id": "bang-diem-du-lich",
+      "src": "./assets/images/diem-du-lich-lang-nghe.jpg",
+      "name": "Bảng Điểm du lịch làng nghề (Thôn Trung)",
+      "caption": "UBND xã Chuyên Mỹ - HTX Nông nghiệp Phú Chuyên: Điểm du lịch làng nghề, Trung tâm thiết kế sáng tạo."
+    },
+    {
+      "id": "den-long",
+      "src": "./assets/images/khong-gian-den-long.jpg",
+      "name": "Không gian đèn lồng khu trưng bày",
+      "caption": "Lối vào khu trưng bày với cột đèn lồng và hồ nước nhỏ."
+    },
+    {
+      "id": "toan-canh",
+      "src": "./assets/images/toan-canh-khu-trung-bay.jpg",
+      "name": "Toàn cảnh khu trưng bày",
+      "caption": "Toàn cảnh khu trưng bày sản phẩm làng nghề Chuyên Mỹ."
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "label": "Tất cả"
+    },
+    {
+      "id": "tranh-binh-phong",
+      "label": "Tranh & Bình phong"
+    },
+    {
+      "id": "dia-vat-pham",
+      "label": "Đĩa & Vật phẩm trưng bày"
+    },
+    {
+      "id": "dua-qua-tang",
+      "label": "Đũa gỗ & Quà tặng"
+    }
+  ],
+  "products": [
+    {
+      "id": "tranh-kham-trai-vinh-quy-bai-to",
+      "name": "Tranh khảm trai Vinh quy bái tổ",
+      "category": "tranh-binh-phong",
+      "image": "./assets/images/tranh-kham-trai-vinh-quy-bai-to.jpg",
+      "desc": "Tranh khảm trai khổ ngang tả đoàn rước, cầu cổng làng, cây đa cổ thụ và kiến trúc làng quê Việt.",
+      "material": "Khảm trai trên nền gỗ (chi tiết liên hệ xưởng)",
+      "source": "Tên tác phẩm theo xác nhận của chủ cơ sở. Ảnh thật từ kho ảnh của chủ cơ sở."
+    },
+    {
+      "id": "ong-but-kham-sen",
+      "name": "Ống cắm bút khảm sen",
+      "category": "dia-vat-pham",
+      "image": "./assets/images/ong-but-kham-sen.jpg",
+      "desc": "Ống gỗ khảm ốc, trai họa tiết hoa sen.",
+      "material": "Gỗ khảm ốc/trai (chi tiết liên hệ xưởng)",
+      "source": "Tên gọi mô tả theo ảnh, cần chủ cơ sở xác nhận. Ảnh thật từ kho ảnh của chủ cơ sở."
+    },
+    {
+      "id": "dia-tron-kham-chim-hoa",
+      "name": "Đĩa tròn khảm chim hoa",
+      "category": "dia-vat-pham",
+      "image": "./assets/images/dia-tron-kham-chim-hoa.jpg",
+      "desc": "Đĩa tròn khảm ốc, trai hình chim đậu cành hoa, đặt trên đế gỗ chạm.",
+      "material": "Gỗ khảm ốc/trai (chi tiết liên hệ xưởng)",
+      "source": "Tên gọi mô tả theo ảnh, cần chủ cơ sở xác nhận. Ảnh thật từ kho ảnh của chủ cơ sở."
+    },
+    {
+      "id": "binh-phong-kham-hoa-chim",
+      "name": "Bình phong khảm hoa chim",
+      "category": "tranh-binh-phong",
+      "image": "./assets/images/binh-phong-kham-hoa-chim.jpg",
+      "desc": "Bình phong gỗ khảm ốc, trai họa tiết cành hoa, bướm và chim.",
+      "material": "Gỗ khảm ốc/trai (chi tiết liên hệ xưởng)",
+      "source": "Tên gọi mô tả theo ảnh, cần chủ cơ sở xác nhận. Ảnh thật từ kho ảnh của chủ cơ sở."
+    },
+    {
+      "id": "tranh-kham-chu-phuc",
+      "name": "Tranh khảm chữ Phúc",
+      "category": "tranh-binh-phong",
+      "image": "./assets/images/tranh-kham-chu-phuc.jpg",
+      "desc": "Tranh khung gỗ khảm chữ Phúc lớn ở giữa, xung quanh là các chữ Phúc nhỏ.",
+      "material": "Gỗ khảm ốc/trai (chi tiết liên hệ xưởng)",
+      "source": "Tên gọi mô tả theo ảnh, cần chủ cơ sở xác nhận. Ảnh thật từ kho ảnh của chủ cơ sở."
+    },
+    {
+      "id": "dia-kham-rong",
+      "name": "Đĩa khảm Rồng",
+      "category": "dia-vat-pham",
+      "image": "./assets/images/dia-kham-rong.jpg",
+      "desc": "Đĩa trưng bày khảm họa tiết Rồng trên đế gỗ chạm. Chỉ giữ 1 ảnh đẹp nhất.",
+      "material": "Chi tiết chất liệu, kích thước: liên hệ xưởng",
+      "source": "Tên tác phẩm theo xác nhận của chủ cơ sở. Ảnh thật từ kho ảnh của chủ cơ sở."
+    },
+    {
+      "id": "dia-bau-duc-kham-oc-do-tich-co-trang-trung-quoc",
+      "name": "Đĩa bầu dục khảm ốc đỏ tích cổ trang Trung Quốc",
+      "category": "dia-vat-pham",
+      "image": "./assets/images/dia-bau-duc-kham-oc-do-tich-co-trang-trung-quoc.jpg",
+      "desc": "Đĩa hình bầu dục khảm ốc đỏ, thể hiện tích cổ trang Trung Quốc, đặt trên đế gỗ chạm. Ảnh nền sáng có bóng đổ tự nhiên.",
+      "material": "Khảm ốc đỏ (chi tiết liên hệ xưởng)",
+      "source": "Tên tác phẩm theo xác nhận của chủ cơ sở. Ảnh thật từ kho ảnh của chủ cơ sở."
+    },
+    {
+      "id": "vat-pham-co-nap-nen-do",
+      "name": "Vật phẩm nhỏ có nắp (ảnh mẫu từ kho ảnh)",
+      "category": "dia-vat-pham",
+      "image": "./assets/images/vat-pham-co-nap-nen-do.jpg",
+      "desc": "Nhiều vật phẩm nhỏ tròn có nắp, màu đồng nâu, lòng bạc, chụp trên nền vải đỏ.",
+      "material": "Chưa xác định, liên hệ xưởng để biết chất liệu",
+      "source": "Ảnh thật trong kho ảnh (IMG_4309). Tên gọi chính thức cần chủ cơ sở xác nhận."
+    },
+    {
+      "id": "dua-go-qua-tang",
+      "name": "Đũa gỗ & quà tặng thủ công",
+      "category": "dua-qua-tang",
+      "image": null,
+      "desc": "Đũa gỗ và các mặt hàng quà tặng, sản xuất, bán buôn, bán lẻ; nhận đặt hàng theo yêu cầu.",
+      "material": "Gỗ (theo yêu cầu đặt hàng)",
+      "source": "Theo biển hiệu cơ sở. Cần bổ sung ảnh sản phẩm."
+    }
+  ],
+  "priceText": "Liên hệ báo giá trực tiếp tại xưởng"
+}
+</script>
+<script type="application/json" id="site-state">{}</script>
+<script id="site-js">
+(function () {
+  'use strict';
+
+  /* Chụp lại bản gốc của trang TRƯỚC khi JS vẽ nội dung, dùng để xuất file index.html */
+  var TEMPLATE = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var esc = function (s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  };
+
+  var DATA = JSON.parse($('#site-data').textContent);
+  var DEFAULT_PHONES = [
+    { raw: '0936419168', display: '0936 419 168' },
+    { raw: '0817849988', display: '0817 84 99 88' }
+  ];
+  var DEFAULT_EMAIL = 'duagohunghong@gmail.com';
+  var DEFAULT_NAME = 'Đồ Gỗ Hùng Hồng';
+  var STORE_KEY = 'hunghong_state_v1';
+  var GH_USER = 'dohieugs';
+  var SOFT_LIMIT = 6 * 1024 * 1024;
+  var HARD_LIMIT = 15 * 1024 * 1024;
+
+  /* ---------- Trạng thái ---------- */
+  function emptyState() {
+    return { v: 1, savedAt: 0, info: { name: '', phone: '', email: '', address: '', domain: '' }, images: [], posts: [] };
+  }
+  function normalize(s) {
+    var e = emptyState();
+    if (!s || typeof s !== 'object') return e;
+    e.savedAt = +s.savedAt || 0;
+    Object.keys(e.info).forEach(function (k) { e.info[k] = (s.info && typeof s.info[k] === 'string') ? s.info[k] : ''; });
+    e.images = Array.isArray(s.images) ? s.images.filter(function (i) { return i && i.src; }) : [];
+    e.posts = Array.isArray(s.posts) ? s.posts.filter(function (p) { return p && p.title; }) : [];
+    return e;
+  }
+  function loadState() {
+    var embedded = emptyState();
+    try { embedded = normalize(JSON.parse($('#site-state').textContent)); } catch (e) {}
+    var local = null;
+    try { local = normalize(JSON.parse(localStorage.getItem(STORE_KEY))); } catch (e) {}
+    return (local && local.savedAt > embedded.savedAt) ? local : embedded;
+  }
+  var state = loadState();
+  var storageWarned = false;
+  function persist() {
+    state.savedAt = Date.now();
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
+    catch (e) {
+      if (!storageWarned) { storageWarned = true; toast('Bộ nhớ trình duyệt đầy. Hãy bấm tải file index.html ngay để không mất dữ liệu.'); }
+    }
+  }
+
+  /* ---------- Tiện ích ---------- */
+  var toastTimer;
+  function toast(msg) {
+    var t = $('#toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, 3600);
+  }
+  function digits(s) { return String(s || '').replace(/[^\d+]/g, '').replace(/^\+84/, '0'); }
+  function uid() { return 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }, function () { return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;left:-9999px;top:0';
+    document.body.appendChild(ta); ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function normDomain(v) {
+    v = String(v || '').trim().toLowerCase().replace(/^[a-z]+:\/\//, '').replace(/[\/?#].*$/, '').replace(/:\d+$/, '').replace(/\.$/, '');
+    return v;
+  }
+  function validDomain(d) { return /^(?=.{4,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,}$/.test(d); }
+
+  /* ---------- Thông tin liên hệ ---------- */
+  function contacts() {
+    var i = state.info, c = {};
+    var custom = digits(i.phone);
+    c.phones = custom.length >= 8 ? [{ raw: custom, display: i.phone.trim() }] : DEFAULT_PHONES;
+    c.email = /.+@.+\..+/.test(i.email.trim()) ? i.email.trim() : DEFAULT_EMAIL;
+    c.name = i.name.trim() || DEFAULT_NAME;
+    return c;
+  }
+  function renderBrand() {
+    var c = contacts();
+    $$('[data-bind="name"]').forEach(function (n) { n.textContent = c.name; });
+    $$('[data-bind="name-upper"]').forEach(function (n) { n.textContent = c.name.toUpperCase(); });
+    $$('[data-bind="phone1"]').forEach(function (n) { n.textContent = c.phones[0].display; });
+    $$('[data-bind="phone2"]').forEach(function (n) { if (c.phones[1]) n.textContent = c.phones[1].display; });
+    $$('[data-bind="email"]').forEach(function (n) { n.textContent = c.email; });
+    $$('[data-phone2-wrap]').forEach(function (n) { n.hidden = !c.phones[1]; n.style.display = c.phones[1] ? '' : 'none'; });
+    var setHref = function (key, href) { $$('[data-link="' + key + '"]').forEach(function (a) { a.setAttribute('href', href); }); };
+    setHref('tel1', 'tel:' + c.phones[0].raw);
+    setHref('zalo1', 'https://zalo.me/' + c.phones[0].raw);
+    if (c.phones[1]) { setHref('tel2', 'tel:' + c.phones[1].raw); setHref('zalo2', 'https://zalo.me/' + c.phones[1].raw); }
+    setHref('mail', 'mailto:' + c.email);
+    var addr = $('[data-bind="address1"]');
+    if (addr) addr.textContent = state.info.address.trim() || 'Đường Nhà Văn Hóa Thôn Thượng – Chuyên Mỹ – Phú Xuyên – Hà Nội.';
+    document.title = c.name + ' - Chạm gỗ, khảm ốc, khảm trai làng nghề Chuyên Mỹ';
+    var d = normDomain(state.info.domain);
+    var meta = $('meta[name="custom-domain"]');
+    if (meta) meta.setAttribute('content', validDomain(d) ? d : '');
+    var line = $('#domainLine');
+    if (validDomain(d)) { line.hidden = false; line.textContent = 'Tên miền website: ' + d; } else { line.hidden = true; }
+  }
+
+  /* ---------- Sản phẩm ---------- */
+  var catFilter = 'all', query = '';
+  function allProducts() {
+    var list = DATA.products.slice();
+    state.images.filter(function (i) { return i.section === 'products'; }).forEach(function (i) {
+      list.push({ id: i.id, name: i.name, category: i.category || 'dia-vat-pham', image: i.src, desc: 'Ảnh sản phẩm do khách bổ sung.', material: '', source: 'Ảnh mới thêm từ bảng điền nhanh.', user: true });
+    });
+    return list;
+  }
+  function allGallery() {
+    var list = DATA.gallery.slice();
+    state.images.filter(function (i) { return i.section === 'gallery'; }).forEach(function (i) {
+      list.push({ id: i.id, src: i.src, name: i.name, caption: i.name, user: true });
+    });
+    return list;
+  }
+  function catLabel(id) { var c = DATA.categories.filter(function (x) { return x.id === id; })[0]; return c ? c.label : ''; }
+  function strip(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'); }
+
+  function renderFilters() {
+    $('#filterBtns').innerHTML = DATA.categories.map(function (c) {
+      return '<button type="button" class="chip" data-cat="' + esc(c.id) + '" aria-pressed="' + (c.id === catFilter) + '">' + esc(c.label) + '</button>';
+    }).join('');
+  }
+  function productImg(p) {
+    if (!p.image) return '<div class="pimg"><div class="noimg">Cần bổ sung ảnh<br>(dùng bảng “Tự Điền Thông Tin”)</div></div>';
+    return '<button type="button" class="pimg" data-zoom="' + esc(p.id) + '" aria-label="Xem ảnh lớn: ' + esc(p.name) + '"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy"></button>';
+  }
+  function renderProducts() {
+    var q = strip(query.trim());
+    var items = allProducts().filter(function (p) {
+      return (catFilter === 'all' || p.category === catFilter) && (!q || strip(p.name + ' ' + p.desc + ' ' + p.material).indexOf(q) > -1);
+    });
+    $('#productGrid').innerHTML = items.length ? items.map(function (p) {
+      return '<article class="pcard">' + productImg(p) + '<div class="pbody"><span class="tag">' + esc(catLabel(p.category)) + '</span><h3>' + esc(p.name) + '</h3><p>' + esc(p.desc) + '</p>' +
+        (p.material ? '<p><strong>Chất liệu:</strong> ' + esc(p.material) + '</p>' : '') +
+        '<p><strong>Giá:</strong> ' + esc(DATA.priceText) + '</p><p class="src">' + esc(p.source) + '</p>' +
+        '<button type="button" class="btn btn-gold" data-quote="' + esc(p.id) + '">Hỏi báo giá sản phẩm này</button></div></article>';
+    }).join('') : '<p class="empty" style="grid-column:1/-1">Không tìm thấy sản phẩm phù hợp. Hãy thử từ khóa khác.</p>';
+    $('#resultInfo').textContent = 'Hiển thị ' + items.length + ' sản phẩm';
+    $('#priceText').textContent = DATA.priceText;
+    // danh sách cho form báo giá
+    var sel = $('#qProduct'), cur = sel.value;
+    sel.innerHTML = '<option value="">Chưa chọn / tư vấn chung</option>' + allProducts().map(function (p) { return '<option value="' + esc(p.id) + '">' + esc(p.name) + '</option>'; }).join('');
+    sel.value = cur;
+  }
+  function renderGallery() {
+    $('#galleryGrid').innerHTML = allGallery().map(function (g, i) {
+      return '<article class="pcard"><button type="button" class="pimg" data-gal="' + i + '" aria-label="Xem ảnh lớn: ' + esc(g.name) + '"><img src="' + esc(g.src) + '" alt="' + esc(g.name) + '" loading="lazy"></button><div class="pbody"><h3>' + esc(g.name) + '</h3><p>' + esc(g.caption) + '</p></div></article>';
+    }).join('');
+  }
+  function renderPosts() {
+    var box = $('#posts');
+    if (!state.posts.length) { box.innerHTML = '<p class="empty">Chưa có bài viết mới. Bấm “Tự Điền Thông Tin &amp; Thêm Ảnh/Bài Viết” để thêm bài viết đầu tiên.</p>'; return; }
+    box.innerHTML = state.posts.slice().reverse().map(function (p) {
+      var paras = String(p.body || '').split(/\n+/).filter(Boolean).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('');
+      return '<article class="post"><h4>' + esc(p.title) + '</h4><span class="date">' + esc(p.date || '') + '</span>' +
+        (p.summary ? '<p>' + esc(p.summary) + '</p>' : '') + (paras ? '<details><summary>Đọc tiếp</summary>' + paras + '</details>' : '') + '</article>';
+    }).join('');
+  }
+
+  /* ---------- Lightbox ---------- */
+  var lb = { list: [], i: 0, opener: null };
+  function lbOpen(list, i) {
+    lb.list = list; lb.i = i; lb.opener = document.activeElement;
+    $('#lightbox').hidden = false; lbShow(); $('#lbClose').focus();
+  }
+  function lbShow() {
+    var it = lb.list[lb.i]; if (!it) return;
+    $('#lbImg').src = it.src; $('#lbImg').alt = it.name; $('#lbCap').textContent = it.name + (it.caption && it.caption !== it.name ? ' – ' + it.caption : '');
+    var multi = lb.list.length > 1;
+    $('#lbPrev').hidden = !multi; $('#lbNext').hidden = !multi;
+  }
+  function lbMove(d) { lb.i = (lb.i + d + lb.list.length) % lb.list.length; lbShow(); }
+  function lbClose() { $('#lightbox').hidden = true; if (lb.opener && lb.opener.focus) lb.opener.focus(); }
+
+  /* ---------- Form báo giá ---------- */
+  function quoteText() {
+    var c = contacts();
+    var pid = $('#qProduct').value;
+    var prod = allProducts().filter(function (p) { return p.id === pid; })[0];
+    return 'Xin chào ' + c.name + ', tôi muốn được tư vấn và báo giá.\n' +
+      'Họ tên: ' + ($('#qName').value.trim() || '(chưa nhập)') + '\n' +
+      'SĐT/Zalo: ' + ($('#qPhone').value.trim() || '(chưa nhập)') + '\n' +
+      'Sản phẩm quan tâm: ' + (prod ? prod.name : 'Tư vấn chung') + '\n' +
+      'Yêu cầu: ' + ($('#qNote').value.trim() || '(chưa nhập)');
+  }
+
+  /* ---------- Bảng điền nhanh ---------- */
+  var panelOpener = null;
+  function openPanel() {
+    panelOpener = document.activeElement;
+    $('#panel').hidden = false; $('#overlay').hidden = false; document.body.style.overflow = 'hidden';
+    $('#fName').focus();
+  }
+  function closePanel() {
+    $('#panel').hidden = true; $('#overlay').hidden = true; document.body.style.overflow = '';
+    if (panelOpener && panelOpener.focus) panelOpener.focus();
+  }
+  function fillInputs() {
+    var i = state.info;
+    $('#fName').value = i.name; $('#fPhone').value = i.phone; $('#fEmail').value = i.email; $('#fAddress').value = i.address; $('#fDomain').value = i.domain;
+  }
+  function dnsGuide(d) {
+    var www = d.indexOf('www.') === 0;
+    var apex = www ? d.slice(4) : d;
+    var t = '1) Tạo file tên CNAME (viết hoa, không có đuôi) ở thư mục gốc của kho GitHub ' + GH_USER + '/do-go-hung-hong, nội dung đúng 1 dòng:\n' + d + '\n\n';
+    if (www) {
+      t += '2) Cấu hình DNS tại nơi mua tên miền:\n   CNAME   www   →   ' + GH_USER + '.github.io\n   (nên thêm bản ghi A cho ' + apex + ' trỏ tới 4 IP bên dưới để vào không cần www)\n';
+    } else {
+      t += '2) Cấu hình DNS tại nơi mua tên miền (tên miền chính ' + d + '):\n   A   @   185.199.108.153\n   A   @   185.199.109.153\n   A   @   185.199.110.153\n   A   @   185.199.111.153\n   CNAME   www   →   ' + GH_USER + '.github.io   (tùy chọn)\n';
+    }
+    t += '\n3) Vào GitHub → Settings → Pages → Custom domain: nhập ' + d + ' → Save.\n4) Chờ DNS cập nhật (vài phút đến tối đa khoảng 24 giờ), rồi tích “Enforce HTTPS”.';
+    return t;
+  }
+  function renderDomain() {
+    var raw = $('#fDomain').value, msg = $('#domainMsg'), box = $('#dnsBox');
+    var d = normDomain(raw);
+    if (!raw.trim()) { msg.textContent = ''; msg.className = 'msg'; box.hidden = true; return; }
+    if (validDomain(d)) {
+      msg.textContent = 'Đã ghi nhận tên miền: ' + d; msg.className = 'msg ok';
+      $('#dnsText').textContent = dnsGuide(d); box.hidden = false;
+    } else {
+      msg.textContent = 'Tên miền chưa đúng dạng (ví dụ: tenmiencuakhach.vn).'; msg.className = 'msg err'; box.hidden = true;
+    }
+  }
+  function onInfoInput() {
+    var i = state.info;
+    i.name = $('#fName').value; i.phone = $('#fPhone').value; i.email = $('#fEmail').value; i.address = $('#fAddress').value;
+    var d = normDomain($('#fDomain').value);
+    i.domain = validDomain(d) ? d : $('#fDomain').value.trim();
+    renderDomain(); renderBrand(); persist(); renderSize();
+  }
+
+  /* ----- ảnh ----- */
+  var queue = [];
+  function readImage(file) {
+    return new Promise(function (resolve, reject) {
+      if (!file || file.type.indexOf('image/') !== 0) return reject(new Error('not image'));
+      var fr = new FileReader();
+      fr.onerror = reject;
+      fr.onload = function () {
+        var img = new Image();
+        img.onerror = reject;
+        img.onload = function () {
+          var max = 1400, w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, max / Math.max(w, h));
+          var cv = document.createElement('canvas'); cv.width = Math.round(w * k); cv.height = Math.round(h * k);
+          var cx = cv.getContext('2d'); cx.fillStyle = '#fff'; cx.fillRect(0, 0, cv.width, cv.height); cx.drawImage(img, 0, 0, cv.width, cv.height);
+          resolve({ src: cv.toDataURL('image/jpeg', 0.82), name: (file.name || '').replace(/\.[^.]+$/, '') });
+        };
+        img.src = fr.result;
+      };
+      fr.readAsDataURL(file);
+    });
+  }
+  function enqueue(files) {
+    var arr = Array.prototype.slice.call(files).filter(function (f) { return f.type.indexOf('image/') === 0; });
+    if (!arr.length) { toast('Không thấy ảnh. Hãy sao chép ảnh rồi dán lại.'); return; }
+    Promise.all(arr.map(readImage)).then(function (res) {
+      queue = queue.concat(res); showPending();
+    }, function () { toast('Không đọc được ảnh này. Hãy thử ảnh khác.'); });
+  }
+  function showPending() {
+    var box = $('#pending');
+    if (!queue.length) { box.hidden = true; return; }
+    box.hidden = false;
+    $('#pendingImg').src = queue[0].src;
+    $('#fImgName').value = queue[0].name && !/^(image|img|ảnh)/i.test(queue[0].name) ? queue[0].name : '';
+    $('#queueInfo').textContent = queue.length > 1 ? 'Còn ' + queue.length + ' ảnh đang chờ (thêm lần lượt từng ảnh).' : '';
+    toggleCat();
+  }
+  function toggleCat() { $('#catField').style.display = $('#fImgSection').value === 'products' ? '' : 'none'; }
+  function addPending() {
+    if (!queue.length) return;
+    var it = queue.shift();
+    state.images.push({ id: uid(), name: $('#fImgName').value.trim() || 'Ảnh mới', section: $('#fImgSection').value, category: $('#fImgCat').value, src: it.src });
+    persist(); renderAll(); showPending(); toast('Đã thêm ảnh vào trang.');
+  }
+  function renderUserLists() {
+    $('#userImgs').innerHTML = state.images.map(function (i) {
+      return '<li><img src="' + esc(i.src) + '" alt=""><span class="t">' + esc(i.name) + ' · ' + (i.section === 'products' ? 'Sản phẩm' : 'Trưng bày') + '</span><button type="button" data-delimg="' + esc(i.id) + '">Xóa</button></li>';
+    }).join('');
+    $('#userPosts').innerHTML = state.posts.map(function (p) {
+      return '<li><span class="t">' + esc(p.title) + '</span><button type="button" data-delpost="' + esc(p.id) + '">Xóa</button></li>';
+    }).join('');
+  }
+
+  /* ----- xuất file ----- */
+  function stateJson() { return JSON.stringify(state).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029'); }
+  function buildHtml() {
+    var doc = new DOMParser().parseFromString(TEMPLATE, 'text/html');
+    var savedAt = Date.now();
+    var snap = JSON.parse(JSON.stringify(state)); snap.savedAt = savedAt;
+    doc.getElementById('site-state').textContent = JSON.stringify(snap).replace(/</g, '\\u003c');
+    var c = contacts(), d = normDomain(state.info.domain), okDomain = validDomain(d);
+    doc.title = c.name + ' - Chạm gỗ, khảm ốc, khảm trai làng nghề Chuyên Mỹ';
+    var meta = doc.querySelector('meta[name="custom-domain"]'); if (meta) meta.setAttribute('content', okDomain ? d : '');
+    if (okDomain) {
+      var link = doc.createElement('link'); link.setAttribute('rel', 'canonical'); link.setAttribute('href', 'https://' + d + '/');
+      doc.head.appendChild(link);
+    }
+    var clean = function (s) { return String(s).replace(/-{2,}|[<>]/g, ' '); };
+    var note = '\n<!-- XUẤT TỪ BẢNG ĐIỀN NHANH ' + clean(new Date(savedAt).toLocaleString('vi-VN')) +
+      '\n  Thương hiệu: ' + clean(c.name) + '\n  SĐT/Zalo: ' + clean(c.phones.map(function (p) { return p.display; }).join(' / ')) +
+      '\n  Email: ' + clean(c.email) + '\n  Tên miền: ' + (okDomain ? d : '(chưa có)') + ' -->\n';
+    var out = doc.documentElement.outerHTML;
+    return '<!DOCTYPE html>\n' + out.replace('<head>', function () { return '<head>' + note; });
+  }
+  function bytes(n) { return n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB'; }
+  function stateBytes() { return stateJson().length; }
+  function renderSize() {
+    var n = stateBytes() + 60000, el = $('#sizeInfo');
+    if (!state.images.length && !state.posts.length) { el.textContent = ''; el.className = 'msg'; return; }
+    if (n > HARD_LIMIT) { el.className = 'msg err'; el.textContent = 'File sẽ khoảng ' + bytes(n) + ', quá nặng. Hãy xóa bớt ảnh và gửi ảnh gốc cho anh chép vào assets/images/.'; }
+    else if (n > SOFT_LIMIT) { el.className = 'msg warn'; el.textContent = 'File sẽ khoảng ' + bytes(n) + ', khá nặng. Nên chọn ít ảnh hơn hoặc gửi ảnh gốc cho anh.'; }
+    else { el.className = 'msg ok'; el.textContent = 'Dung lượng file ước tính: ' + bytes(n) + ' (ổn).'; }
+  }
+  function download() {
+    var html = buildHtml();
+    if (html.length > HARD_LIMIT) toast('File rất nặng (' + bytes(html.length) + '). Vẫn tải, nhưng nên gửi ảnh gốc riêng.');
+    var blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'index.html';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+    toast('Đã tải file index.html (' + bytes(html.length) + '). Hãy gửi file này cho anh.');
+  }
+  function summaryText() {
+    var c = contacts(), d = normDomain(state.info.domain), ok = validDomain(d), L = [];
+    L.push('=== THÔNG TIN KHÁCH ĐÃ ĐIỀN ===');
+    L.push('Tên thương hiệu: ' + c.name);
+    L.push('SĐT/Zalo: ' + c.phones.map(function (p) { return p.display; }).join(' - '));
+    L.push('Email: ' + c.email);
+    L.push('Địa chỉ: ' + (state.info.address.trim() || '(giữ mặc định)'));
+    L.push('Tên miền: ' + (ok ? d : (state.info.domain.trim() ? state.info.domain.trim() + ' (chưa đúng dạng)' : '(chưa có)')));
+    if (ok) { L.push(''); L.push('--- Nội dung file CNAME ---'); L.push(d); L.push(''); L.push('--- Cấu hình DNS ---'); L.push(dnsGuide(d)); }
+    L.push(''); L.push('=== ẢNH MỚI (' + state.images.length + ') ===');
+    state.images.forEach(function (i, n) { L.push((n + 1) + '. ' + i.name + ' – mục ' + (i.section === 'products' ? 'Bộ sưu tập (' + catLabel(i.category) + ')' : 'Không gian trưng bày') + ' (ảnh nằm trong file index.html tải về)'); });
+    L.push(''); L.push('=== BÀI VIẾT MỚI (' + state.posts.length + ') ===');
+    state.posts.forEach(function (p, n) { L.push((n + 1) + '. ' + p.title + '\nTóm tắt: ' + (p.summary || '') + '\n' + (p.body || '') + '\n'); });
+    L.push('Lưu ý: ảnh không dán được vào tin nhắn chữ. Hãy bấm “Tải File index.html” và gửi file đó.');
+    return L.join('\n');
+  }
+  function resetAll() {
+    if (!window.confirm('Xóa toàn bộ chữ, ảnh, bài viết đã điền và quay về mặc định?')) return;
+    state = emptyState(); queue = [];
+    try { localStorage.removeItem(STORE_KEY); } catch (e) {}
+    fillInputs(); renderDomain(); renderAll(); showPending(); renderSize(); toast('Đã khôi phục mặc định.');
+  }
+
+  function renderAll() { renderBrand(); renderFilters(); renderProducts(); renderGallery(); renderPosts(); renderUserLists(); renderSize(); }
+
+  /* ---------- Sự kiện ---------- */
+  function init() {
+    $('#fImgCat').innerHTML = DATA.categories.filter(function (c) { return c.id !== 'all'; }).map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.label) + '</option>'; }).join('');
+    fillInputs(); renderDomain(); renderAll(); toggleCat();
+
+    // menu
+    var menu = $('#menu'), mb = $('#menuBtn');
+    function setMenu(open) { menu.classList.toggle('open', open); mb.setAttribute('aria-expanded', open); mb.textContent = open ? 'Đóng' : 'Menu'; }
+    mb.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+    menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') setMenu(false); });
+
+    // lọc & tìm
+    $('#filterBtns').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-cat]'); if (!b) return;
+      catFilter = b.getAttribute('data-cat'); renderFilters(); renderProducts();
+    });
+    $('#search').addEventListener('input', function (e) { query = e.target.value; renderProducts(); });
+
+    // click trong lưới
+    $('#productGrid').addEventListener('click', function (e) {
+      var q = e.target.closest('[data-quote]');
+      if (q) { $('#qProduct').value = q.getAttribute('data-quote'); document.getElementById('dat-hang').scrollIntoView(); $('#qName').focus({ preventScroll: true }); return; }
+      var z = e.target.closest('[data-zoom]');
+      if (z) {
+        var list = allProducts().filter(function (p) { return p.image; }).map(function (p) { return { id: p.id, src: p.image, name: p.name, caption: p.desc }; });
+        var idx = list.map(function (x) { return x.id; }).indexOf(z.getAttribute('data-zoom'));
+        lbOpen(list, Math.max(0, idx));
+      }
+    });
+    $('#galleryGrid').addEventListener('click', function (e) {
+      var g = e.target.closest('[data-gal]'); if (g) lbOpen(allGallery(), +g.getAttribute('data-gal'));
+    });
+    $('#lbClose').addEventListener('click', lbClose);
+    $('#lbPrev').addEventListener('click', function () { lbMove(-1); });
+    $('#lbNext').addEventListener('click', function () { lbMove(1); });
+    $('#lightbox').addEventListener('click', function (e) { if (e.target.id === 'lightbox') lbClose(); });
+
+    // form báo giá
+    $('#qZalo').addEventListener('click', function () {
+      var t = quoteText(), z = 'https://zalo.me/' + contacts().phones[0].raw;
+      var w = window.open(z, '_blank', 'noopener');
+      copyText(t).then(function () { toast('Đã sao chép nội dung. Trong Zalo hãy dán (Ctrl + V) rồi gửi.'); });
+      if (!w) toast('Trình duyệt chặn cửa sổ mới. Hãy bấm nút Zalo ở đầu trang.');
+    });
+    $('#qMail').addEventListener('click', function () {
+      location.href = 'mailto:' + contacts().email + '?subject=' + encodeURIComponent('Yêu cầu báo giá - ' + contacts().name) + '&body=' + encodeURIComponent(quoteText());
+    });
+    $('#qCopy').addEventListener('click', function () { copyText(quoteText()).then(function (ok) { toast(ok ? 'Đã sao chép nội dung.' : 'Không sao chép được, hãy tự bôi đen và copy.'); }); });
+
+    // bảng điền nhanh
+    $$('[data-open-panel]').forEach(function (b) { b.addEventListener('click', openPanel); });
+    $('#panelClose').addEventListener('click', closePanel);
+    $('#overlay').addEventListener('click', closePanel);
+    ['#fName', '#fPhone', '#fEmail', '#fAddress', '#fDomain'].forEach(function (s) { $(s).addEventListener('input', onInfoInput); });
+
+    var pz = $('#pasteZone');
+    pz.addEventListener('focus', function () { pz.classList.add('active'); });
+    pz.addEventListener('blur', function () { pz.classList.remove('active'); });
+    pz.addEventListener('click', function () { pz.focus(); });
+    document.addEventListener('paste', function (e) {
+      if ($('#panel').hidden) return;
+      var files = [], items = (e.clipboardData && e.clipboardData.items) || [];
+      for (var i = 0; i < items.length; i++) { if (items[i].kind === 'file' && items[i].type.indexOf('image/') === 0) files.push(items[i].getAsFile()); }
+      if (files.length) { e.preventDefault(); enqueue(files); }
+      else if (e.target === pz) toast('Chưa thấy ảnh trong bộ nhớ tạm. Hãy sao chép ảnh trước (Ctrl + C).');
+    });
+    $('#fFile').addEventListener('change', function (e) { enqueue(e.target.files); e.target.value = ''; });
+    $('#fImgSection').addEventListener('change', toggleCat);
+    $('#addImg').addEventListener('click', addPending);
+    $('#skipImg').addEventListener('click', function () { queue.shift(); showPending(); });
+
+    $('#addPost').addEventListener('click', function () {
+      var t = $('#pTitle').value.trim(), s = $('#pSummary').value.trim(), b = $('#pBody').value.trim();
+      if (!t) { toast('Vui lòng điền tiêu đề bài viết.'); $('#pTitle').focus(); return; }
+      if (!s && !b) { toast('Vui lòng điền tóm tắt hoặc nội dung bài viết.'); return; }
+      state.posts.push({ id: uid(), title: t, summary: s, body: b, date: new Date().toLocaleDateString('vi-VN') });
+      $('#pTitle').value = $('#pSummary').value = $('#pBody').value = '';
+      persist(); renderPosts(); renderUserLists(); renderSize(); toast('Đã thêm bài viết.');
+    });
+    $('#panel').addEventListener('click', function (e) {
+      var di = e.target.closest('[data-delimg]'), dp = e.target.closest('[data-delpost]');
+      if (di) { state.images = state.images.filter(function (x) { return x.id !== di.getAttribute('data-delimg'); }); }
+      else if (dp) { state.posts = state.posts.filter(function (x) { return x.id !== dp.getAttribute('data-delpost'); }); }
+      else return;
+      persist(); renderAll();
+    });
+    $('#dlBtn').addEventListener('click', download);
+    $('#copyAll').addEventListener('click', function () { copyText(summaryText()).then(function (ok) { toast(ok ? 'Đã copy. Hãy dán vào Zalo/tin nhắn gửi cho anh.' : 'Không copy được, hãy dùng nút Tải File.'); }); });
+    $('#resetBtn').addEventListener('click', resetAll);
+
+    // bàn phím
+    document.addEventListener('keydown', function (e) {
+      if (!$('#lightbox').hidden) {
+        if (e.key === 'Escape') lbClose(); else if (e.key === 'ArrowLeft') lbMove(-1); else if (e.key === 'ArrowRight') lbMove(1);
+        return;
+      }
+      if (e.key === 'Escape') {
+        if (!$('#panel').hidden) closePanel();
+        else if (menu.classList.contains('open')) { setMenu(false); mb.focus(); }
+      }
+    });
+  }
+  init();
+})();
+
+</script>
 </body>
 </html>

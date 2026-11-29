@@ -1,64 +1,68 @@
-# ĐỒ GỖ HÙNG HỒNG — Website Giới Thiệu & Đặt Hàng Chính Thức
+# Đồ Gỗ Hùng Hồng – Website tĩnh + Bảng "Điền Nhanh & Xuất index.html"
 
-> **Nghệ Thuật Đồ Gỗ Chạm & Khảm Ốc Trai Truyền Thống – Làng nghề Chuyên Mỹ, Phú Xuyên, Hà Nội**
+Website HTML/CSS/JS thuần, chạy trên GitHub Pages, không cần máy chủ, không chứa API key.
 
-- **Website trực tuyến (GitHub Pages):** https://dohieugs.github.io/do-go-hung-hong/
-- **Kho lưu trữ mã nguồn (GitHub Repository):** https://github.com/dohieugs/do-go-hung-hong
+## A. Dành cho khách không rành công nghệ (3 bước)
 
----
+1. Mở website, bấm nút **"Tự Điền Thông Tin & Thêm Ảnh/Bài Viết"**.
+2. Điền chữ, dán tên miền, bấm vào ô ảnh rồi nhấn **Ctrl + V** để dán ảnh (hoặc bấm "Chọn ảnh từ máy tính"), viết bài rồi bấm **"Thêm Bài Viết Ngay"**. Trang phía sau đổi ngay.
+3. Bấm **"Tải File index.html Hoàn Chỉnh"** rồi gửi file đó cho anh qua Zalo. (Hoặc bấm **"Copy Toàn Bộ Nội Dung"** rồi dán vào tin nhắn. Ảnh chỉ nằm trong file tải về.)
 
-## 1. Thông Tin Thương Hiệu Xác Thực
+Điền sai? Bấm **"Khôi Phục Mặc Định"**.
 
-- **Tên cơ sở:** **ĐỒ GỖ HÙNG HỒNG**
-- **Lĩnh vực hoạt động:** Sản xuất – Bán buôn, bán lẻ Đũa gỗ – Đồ gỗ chạm, khảm ốc, trai – Các mặt hàng quà tặng; Nhận đặt hàng theo yêu cầu.
-- **Gắn kết địa phương:** Điểm du lịch làng nghề – Trung tâm thiết kế sáng tạo, giới thiệu, quảng bá và bán sản phẩm làng nghề truyền thống, sản phẩm OCOP xã Chuyên Mỹ *(UBND xã Chuyên Mỹ – HTX Nông nghiệp Phú Chuyên)*.
-- **Hệ thống cơ sở:**
-  - **Cơ sở 1:** Đường Nhà Văn Hóa Thôn Thượng – Chuyên Mỹ – Phú Xuyên – Hà Nội.
-  - **Cơ sở 2:** Khu trưng bày sản phẩm làng nghề Chuyên Mỹ (Thôn Trung) – Phú Xuyên – Hà Nội.
-- **Điện thoại / Zalo:** `0936 419 168` – `0817 84 99 88`
-- **Email:** `duagohunghong@gmail.com`
-- **Mã số thuế:** `001179039831`
+> Trình duyệt không tự gửi file đi. Khách phải tự gửi file `index.html` đã tải.
+> Ảnh dán vào được nén về tối đa 1400px. Nếu file quá nặng (>6 MB) bảng sẽ nhắc; khi đó hãy gửi ảnh gốc riêng để chép vào `assets/images/`.
 
----
+## B. Cấu trúc tệp
 
-## 2. Cấu Trúc Thư Mục Dự Án
+| Tệp | Vai trò |
+|---|---|
+| `index.html` | **Bản chạy được**, đã ghép sẵn CSS + JS + dữ liệu (1 tệp độc lập). Đây là tệp được xuất ra. |
+| `index.template.html`, `styles.css`, `script.js`, `data/products.json` | Mã nguồn để chỉnh sửa. |
+| `build.py` | Ghép nguồn thành `index.html`: `python build.py` |
+| `assets/images/` | Ảnh thật đã lọc trùng. Dùng đường dẫn `./assets/images/...` |
 
-```text
-do-go-hung-hong/
-├── index.html                        # Trang chủ hoàn chỉnh (SEO, Schema LocalBusiness, Split-Hero)
-├── README.md                         # Tài liệu hướng dẫn dự án & triển khai GitHub Pages
-├── css/
-│   └── style.css                     # Thiết kế Mobile-First, bảng màu di sản làng nghề Việt Nam
-├── js/
-│   ├── data.js                       # Dữ liệu 8 sản phẩm tiêu biểu, thư viện 6 ảnh thực tế & FAQ
-│   └── main.js                       # Bộ lọc, tìm kiếm tiếng Việt, Modal, Lightbox, Báo giá Zalo/Email
-└── assets/
-    └── images/                       # 6 ảnh thực tế nguyên bản 100% chất lượng
-        ├── dai-dien-hung-hong.jpg
-        ├── bien-hieu-hung-hong.jpg
-        ├── diem-du-lich-lang-nghe.jpg
-        ├── khong-gian-den-long.jpg
-        ├── toan-canh-khu-trung-bay.jpg
-        └── cong-chao-festival.jpg
+Sau mỗi lần sửa nguồn, chạy `python build.py` rồi commit `index.html`.
+
+## C. Chạy thử trên máy
+
 ```
+python -m http.server 8000
+```
+rồi mở http://localhost:8000 (hoặc dùng VS Code Live Server). Bấm đúp mở thẳng `index.html` cũng chạy được.
 
----
+## D. Đưa lên GitHub `dohieugs/do-go-hung-hong`
 
-## 3. Tính Năng Nổi Bật
+```
+git add .
+git commit -m "Cap nhat website Do Go Hung Hong + bang dien nhanh"
+git push origin main
+```
+Vào **Settings → Pages → Deploy from a branch → main / (root)**.
 
-1. **Split-Hero Tôn Vinh Hình Ảnh Thực Tế:** Hiển thị nguyên bản 100% bức ảnh người đại diện & không gian tác phẩm (`dai-dien-hung-hong.jpg`) trong khung viền vàng đồng `#C59B27` trên nền nâu gỗ trầm `#3B2314`, không phủ tối hay chèn chữ đè lên nhân vật.
-2. **Bộ Sưu Tập 8 Dòng Sản Phẩm Chủ Lực:** Lọc mượt theo danh mục (*Tất cả / Nội thất / Tranh & Trang trí / Đũa gỗ & Quà tặng*), tìm kiếm từ khóa tiếng Việt có dấu & không dấu, xem Modal chi tiết và hỏi nhanh qua Zalo.
-3. **Thư Viện Không Gian Trưng Bày & Lightbox:** Xem phóng to toàn màn hình 6 bức ảnh thực tế tại xưởng và Điểm du lịch làng nghề Chuyên Mỹ (hỗ trợ nút Trước/Sau và phím `ESC`, `←`, `→`).
-4. **Form Tạo Yêu Cầu Báo Giá Thông Minh (Client-side):** Tự động tổng hợp yêu cầu gửi thẳng sang Zalo `0936 419 168`, gửi Email `duagohunghong@gmail.com` hoặc sao chép nhanh một chạm.
-5. **Dự Phòng Lỗi Ảnh (`onerror`):** Tự động hiển thị khung SVG nghệ thuật mang nhận diện Đồ Gỗ Hùng Hồng kèm tên file nếu thiếu tài nguyên ảnh.
+## E. Gắn tên miền riêng
 
----
+1. Khi khách dán tên miền vào Bước 1, bảng tự hiện hướng dẫn riêng (nội dung `CNAME` và DNS), cũng có trong nút Copy. Tên miền cũng được ghi vào `<meta name="custom-domain">` và chú thích đầu file `index.html` xuất ra.
+2. Tạo tệp `CNAME` (viết hoa, không đuôi) ở thư mục gốc kho, 1 dòng: `tenmien.vn`.
+3. DNS tại nơi mua tên miền:
+   - Tên miền gốc: 4 bản ghi `A` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; thêm `CNAME www → dohieugs.github.io`.
+   - Chỉ dùng `www`: `CNAME www → dohieugs.github.io`.
+4. GitHub → Settings → Pages → Custom domain → nhập tên miền → Save.
+5. Chờ DNS cập nhật (vài phút đến khoảng 24 giờ), rồi tích **Enforce HTTPS**.
 
-## 4. Hướng Dẫn Bật / Kiểm Tra GitHub Pages
+> Chưa tạo sẵn tệp `CNAME` vì chưa có tên miền thật. Tạo sai sẽ làm hỏng trang.
 
-1. Truy cập kho lưu trữ: `https://github.com/dohieugs/do-go-hung-hong`
-2. Vào mục **Settings** -> chọn **Pages** ở thanh menu bên trái.
-3. Tại phần **Build and deployment** -> **Source**: chọn **Deploy from a branch**.
-4. Tại mục **Branch**: chọn nhánh **`main`** và thư mục **`/ (root)`**, sau đó bấm **Save**.
-5. Sau khoảng 1–2 phút, website sẽ hoạt động tại địa chỉ chính thức:
-   👉 **https://dohieugs.github.io/do-go-hung-hong/**
+## F. Tình trạng nội dung
+
+**Đã sẵn sàng:** giao diện, menu, lọc/tìm kiếm, lightbox, form Zalo/Email/sao chép, bảng điền nhanh, xuất/copy/khôi phục, 6 ảnh thật (biển hiệu, cổng chào, bảng Điểm du lịch, đèn lồng, toàn cảnh; ảnh đại diện dùng cho Hero và không lặp ở gallery) + 1 ảnh vật phẩm có nắp.
+
+**Ảnh lấy từ máy (Desktop\Kho chứa website\web hong hùng):** Tranh khảm trai Vinh quy bái tổ; Đĩa khảm Rồng (giữ 1 trong 3 ảnh trùng); Đĩa bầu dục khảm ốc đỏ tích cổ trang Trung Quốc (giữ ảnh nền sáng, bỏ ảnh nền đen); thêm tranh chữ Phúc, bình phong hoa chim, đĩa tròn chim hoa, ống cắm bút sen (4 tên này đặt theo hình, cần chủ cơ sở xác nhận).
+
+**Cần bổ sung:**
+- Ảnh **đũa gỗ & quà tặng** (đang hiện khung "Cần bổ sung ảnh"): chép vào `assets/images/`, sửa `"image": null` trong `data/products.json`, chạy `python build.py`.
+- Ảnh `vat-pham-co-nap-nen-do.jpg` (từ `IMG_4309.jpg`): tên chính thức, chất liệu cần chủ cơ sở xác nhận.
+- Giá bán: đang để "Liên hệ báo giá trực tiếp tại xưởng" (không bịa giá).
+- Tên miền, `CNAME`, DNS: chờ có tên miền thật.
+
+## G. Bản sao lưu
+Bản gốc của kho trước khi sửa nằm ở `do-go-hung-hong_BACKUP_1129/` (cạnh thư mục này, không đưa lên GitHub). Các tệp cũ `css/style.css`, `js/*.js` đã được thay bằng bộ tệp mới.
